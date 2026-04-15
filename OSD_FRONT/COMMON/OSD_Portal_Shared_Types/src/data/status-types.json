@@ -1,0 +1,14 @@
+[
+    {
+        "code": "ALL",
+        "name": "All"
+    },
+    {
+        "code": "Active",
+        "name": "Active"
+    },
+    {
+        "code": "Inactive",
+        "name": "Inactive"
+    }
+]

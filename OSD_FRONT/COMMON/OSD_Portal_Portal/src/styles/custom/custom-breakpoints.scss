@@ -1,0 +1,82 @@
+@use 'sass:math';
+
+@mixin generate-width-classes($prefix) {
+    .#{$prefix}\:w-full {
+        width: 100% !important;
+    }
+
+    .#{$prefix}\:w-auto {
+        width: auto !important;
+    }
+
+    .#{$prefix}\:w-max {
+        max-width: none !important;
+    }
+
+    @for $i from 1 through 100 {
+        .#{$prefix}\:w-#{$i} {
+            width: #{$i}rem !important;
+        }
+
+        .#{$prefix}\:w-max-#{$i} {
+            max-width: #{$i}rem !important;
+        }
+    }
+}
+
+@mixin generate-display-classes($prefix) {
+    .#{$prefix}\:block {
+        display: block !important;
+    }
+
+    .#{$prefix}\:inline {
+        display: inline !important;
+    }
+
+    .#{$prefix}\:inline-block {
+        display: inline-block !important;
+    }
+
+    .#{$prefix}\:flex {
+        display: flex !important;
+    }
+
+    .#{$prefix}\:inline-flex {
+        display: inline-flex !important;
+    }
+
+    .#{$prefix}\:grid {
+        display: grid !important;
+    }
+
+    .#{$prefix}\:inline-grid {
+        display: inline-grid !important;
+    }
+
+    .#{$prefix}\:hidden {
+        display: none !important;
+    }
+}
+
+$custom-breakpoints: (
+    xs-custom: 480px,
+    sm-custom: 576px,
+    xm-custom: 650px,
+    md-custom: 768px,
+    ml-custom: 800px,
+    ls-custom: 850px,
+    lm-custom: 900px,
+    lg-custom: 992px,
+    xl-custom: 1200px,
+    xxl-custom: 1400px
+);
+
+@include generate-width-classes(xs-custom);
+@include generate-display-classes(xs-custom);
+
+@each $prefix, $min-width in $custom-breakpoints {
+    @media screen and (min-width: $min-width) {
+        @include generate-width-classes($prefix);
+        @include generate-display-classes($prefix);
+    }
+}

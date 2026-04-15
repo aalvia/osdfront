@@ -1,0 +1,19 @@
+.container {
+    font-family: Poppins, 'Segoe UI', 'Roboto', 'Oxygen',
+        'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+        sans-serif !important;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    color: var(--dark-btn-color);
+    margin-left: 15px;
+}
+
+.title {
+    font-size: 14px !important;
+    color: var(--dark-btn-color);
+    font-weight: 600;
+}
+.subtitle {
+    font-size: 14px !important;
+    color: var(--dark-btn-color)
+}

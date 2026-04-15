@@ -1,0 +1,76 @@
+.notificationContainer {
+    position: relative;
+    margin: 0 10px;
+}
+
+.notificationButton {
+    position: relative;
+    background: transparent;
+    border: none;
+    cursor: pointer;
+}
+
+.notificationBadge {
+    position: absolute;
+    top: -5px;
+    right: -5px;
+    background-color: red;
+    color: white;
+    font-size: 12px;
+    font-weight: bold;
+    border-radius: 25%;
+    padding: 1px;
+    min-width: 20px;
+    min-height: 20px;
+    text-align: center;
+}
+
+.notificationList {
+    position: absolute;
+    top: 40px;
+    right: 0;
+    background-color: #fff;
+    color: #333;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    border-radius: 5px;
+    width: 300px;
+    z-index: 9999;
+}
+
+.notificationItem {
+    padding: 10px 0px;
+    font-size: 14px;
+    display: flex;
+    align-items: center;
+}
+
+.addNotificationButton {
+    background-color: #28a745;
+    color: white;
+    padding: 10px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.header {
+    background-color: var(--secondary-btn-color);
+    padding: 10px;
+    color: #ffffff;
+    border-top-left-radius: 5px;
+    border-top-right-radius: 5px;
+}
+
+.content {
+    padding: 10px;
+    border-bottom-left-radius: 5px;
+    border-bottom-right-radius: 5px;
+    max-height: 300px;
+    overflow-x: auto;
+}
+
+@media (max-width: 576px) {
+    .notificationList {
+        right: -90px;
+        background-color: #fff;
+    }
+}

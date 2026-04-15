@@ -1,0 +1,16 @@
+.container {
+    display: flex;
+    flex-wrap: wrap;
+    padding: 10px 10px 0px 10px;
+    background-color: var(--white-btn-color);
+    height: 100%;
+    overflow: auto;
+}
+
+.headerFieldContainer {
+    padding-bottom: 10px;
+}
+
+.headerField {
+    font-weight: 700;
+}

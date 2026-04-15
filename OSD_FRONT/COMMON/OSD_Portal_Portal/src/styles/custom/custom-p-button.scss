@@ -1,0 +1,182 @@
+@use 'sass:list';
+
+@function is-light($theme) {
+    @return list.index($light-themes, $theme) != null;
+}
+
+@function bg-color($theme) {
+    @if is-light($theme) {
+        @return var(--custom-#{"#{$theme}"}-color);
+    }
+    @else {
+        @return var(--custom-#{"#{$theme}"}-color);
+    }
+}
+
+@function border-color($theme, $state: 'normal') {
+    @if is-light($theme) {
+        @if $state == 'hover' or $state == 'active' {
+            @return var(--custom-#{"#{$theme}"}-outline-color);
+        }
+        @else {
+            @return var(--custom-#{"#{$theme}"}-outline-color);
+        }
+    }
+    @else {
+        @if $state == 'hover' {
+            @return var(--custom-#{"#{$theme}"}-hover-color);
+        }
+        @else if $state == 'active' {
+            @return var(--custom-#{"#{$theme}"}-active-color);
+        }
+        @else {
+            @return transparent;
+        }
+    }
+}
+
+@function text-color($theme) {
+    @if is-light($theme) {
+        @return var(--custom-black-color);
+    }
+    @else {
+        @return var(--custom-white-color);
+    }
+}
+
+$themes: primary, secondary, alert, dark, warning, success, darkblue, deepAquaBlue, strongAmber ,darkGreenTurquoise;
+$light-themes: white, transparent, whiteBack, lavender, whiteBackGray;
+
+@mixin generate-button-theme($theme) {
+
+    .p-button.btn-#{"#{$theme}"} {
+        color: text-color($theme) !important;
+        background: bg-color($theme) !important;
+
+        @if is-light($theme) {
+            border: 1px solid border-color($theme) !important;
+        }
+        @else {
+            border: none !important;
+        }
+    }
+
+    .p-button:not(:disabled).btn-#{"#{$theme}"}:hover {
+        background: if(is-light($theme), var(--custom-#{"#{$theme}"}-outline-color), var(--custom-#{"#{$theme}"}-hover-color)) !important;
+        color: text-color($theme) !important;
+        border-color: border-color($theme, 'hover') !important;
+    }
+
+    .p-button:not(:disabled).btn-#{"#{$theme}"}:active {
+        background: if(is-light($theme), var(--custom-#{"#{$theme}"}-active-color), var(--custom-#{"#{$theme}"}-active-color)) !important;
+        color: text-color($theme) !important;
+        border-color: border-color($theme, 'active') !important;
+    }
+
+    .p-button.p-button-outlined.btn-#{"#{$theme}"} {
+        background-color: if(is-light($theme), 'transparent', 'transparent') !important;
+        color: text-color($theme) !important;
+        border: 1px solid border-color($theme) !important;
+    }
+
+    .p-button.p-button-outlined:not(:disabled).btn-#{"#{$theme}"}:hover {
+        background: if(is-light($theme), var(--custom-#{"#{$theme}"}-outline-color), var(--custom-#{"#{$theme}"}-outline-color)) !important;
+        color: if(is-light($theme), text-color($theme), var(--custom-#{"#{$theme}"}-color)) !important;
+        border: 1px solid border-color($theme, 'hover') !important;
+    }
+
+    .p-button.p-button-outlined:not(:disabled).btn-#{"#{$theme}"}:active {
+        background: if(is-light($theme), var(--custom-#{"#{$theme}"}-color), var(--custom-#{"#{$theme}"}-color)) !important;
+        color: text-color($theme) !important;
+        border: 1px solid border-color($theme, 'active') !important;
+    }
+
+    .p-button.p-button-outlined.btn-#{"#{$theme}"}-fill {
+        background-color: if(is-light($theme), var(--custom-#{"#{$theme}"}-outline-color), var(--custom-#{"#{$theme}"}-outline-color)) !important;
+        color: if(is-light($theme), text-color($theme), var(--custom-#{"#{$theme}"}-color)) !important;
+        border: 1px solid !important;
+    }
+
+    .p-button.p-button-outlined:not(:disabled).btn-#{"#{$theme}"}-fill:hover {
+        background: var(--custom-#{"#{$theme}"}-color) !important;
+        color: text-color($theme) !important;
+        border: 1px solid !important;
+    }
+
+    .p-button.p-button-outlined:not(:disabled).btn-#{"#{$theme}"}-fill:active {
+        background: var(--custom-#{"#{$theme}"}-outline-color) !important;
+        color: if(is-light($theme), text-color($theme), var(--custom-#{"#{$theme}"}-color)) !important;
+        border: 1px solid !important;
+    }
+
+    .p-button.p-button-outlined.btn-#{"#{$theme}"}-outline {
+        background-color: if(is-light($theme), var(--custom-#{"#{$theme}"}-outline-color), var(--custom-#{"#{$theme}"}-outline-color)) !important;
+        color: if(is-light($theme), text-color($theme), var(--custom-#{"#{$theme}"}-color)) !important;
+        border: none !important;
+    }
+
+    .p-button.p-button-outlined:not(:disabled).btn-#{"#{$theme}"}-outline:hover {
+        background: var(--custom-#{"#{$theme}"}-color) !important;
+        color: text-color($theme) !important;
+        border: none !important;
+    }
+
+    .p-button.p-button-outlined:not(:disabled).btn-#{"#{$theme}"}-outline:active {
+        background: var(--custom-#{"#{$theme}"}-outline-color) !important;
+        color: if(is-light($theme), text-color($theme), var(--custom-#{"#{$theme}"}-color)) !important;
+        border: none !important;
+    }
+
+    .p-button.p-button-text.btn-#{"#{$theme}"} {
+        background-color: transparent !important;
+        color: if(is-light($theme), text-color($theme), var(--custom-#{"#{$theme}"}-color)) !important;
+        border-color: transparent !important;
+    }
+
+    .p-button.p-button-text:not(:disabled).btn-#{"#{$theme}"}:hover {
+        background: if(is-light($theme), rgba(0, 0, 0, 0.04),  var(--custom-#{"#{$theme}"}-outline-color)) !important;
+        color: if(is-light($theme), text-color($theme), var(--custom-#{"#{$theme}"}-color)) !important;
+        border-color: transparent !important;
+    }
+
+    .p-button.p-button-text:not(:disabled).btn-#{"#{$theme}"}:active {
+        background: transparent !important;
+        color: var(--custom-#{"#{$theme}"}-color) !important;
+        border-color: transparent !important;
+    }
+
+    .p-button.p-button-link.btn-#{"#{$theme}"} {
+        color: var(--custom-#{"#{$theme}"}-color) !important;
+        background: transparent !important;
+        border: transparent !important;
+    }
+
+    .p-button.p-button-link:not(:disabled).btn-#{"#{$theme}"}:hover {
+        background: transparent !important;
+        color: var(--custom-#{"#{$theme}"}-color) !important;
+        border-color: transparent !important;
+    }
+
+    .p-button.p-button-link:not(:disabled).btn-#{"#{$theme}"}:hover .p-button-label {
+        text-decoration: underline !important;
+    }
+
+    .p-button.p-button-link:not(:disabled).btn-#{"#{$theme}"}:focus {
+        background: transparent !important;
+        border-color: transparent !important;
+    }
+
+    .p-button.p-button-link:not(:disabled).btn-#{"#{$theme}"}:active {
+        background: transparent !important;
+        color: var(--custom-#{"#{$theme}"}-color) !important;
+        border-color: transparent !important;
+    }
+}
+
+@each $theme in $themes {
+    @include generate-button-theme($theme);
+}
+
+@each $theme in $light-themes {
+    @include generate-button-theme($theme);
+}

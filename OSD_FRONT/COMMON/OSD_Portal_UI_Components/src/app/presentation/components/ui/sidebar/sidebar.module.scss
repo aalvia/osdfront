@@ -1,0 +1,35 @@
+.container {
+    display: flex;
+    height: 100vh;
+    overflow: hidden;
+}
+
+.main {
+    background-color: var(--whiteBack-btn-color);
+}
+
+.content {
+    flex-grow: 1;
+    overflow-y: auto;
+    box-sizing: border-box;
+    padding: 2%;
+}
+
+.overlay {
+    position: absolute;
+    top: 17.5px;
+    z-index: 9;
+    transition: transform 0.2s ease-out, box-shadow 0.2s ease;
+}
+
+.accountContent {
+    display: none;
+}
+
+@media (max-width: 500px) {
+
+    .accountContent {
+        display: block;
+    }
+
+}

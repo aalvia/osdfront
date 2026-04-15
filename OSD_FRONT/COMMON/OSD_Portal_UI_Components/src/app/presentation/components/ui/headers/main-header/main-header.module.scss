@@ -1,0 +1,58 @@
+.imageContainer {
+    width: auto;
+    height: auto;
+    top: 4;
+    position: relative;
+}
+
+.osd_image_container {
+    display: flex;
+    flex: 1;
+    flex-wrap: wrap;
+}
+
+.imageContainer img {
+    width: 120px;
+    transition: all 0.6s ease-in-out;
+}
+
+.endContent {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+}
+
+.txtContainer {
+    display: grid;
+    flex: 1;
+    flex-direction: column;
+    min-width: 0;
+    max-height: 2.5rem;
+}
+
+.title {
+    color: var(--primary-color);
+    font-size: 18px !important;
+    font-weight: 600;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+@media (max-width: 768px) {
+    .imageContainer img {
+        width: 100px;
+    }
+}
+
+@media (max-width: 480px) {
+    .imageContainer img {
+        width: 80px;
+    }
+}
+
+@media (max-width: 376px) {
+    .imageContainer img {
+        width: 60px;
+    }
+}

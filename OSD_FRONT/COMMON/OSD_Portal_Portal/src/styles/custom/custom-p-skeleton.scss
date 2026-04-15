@@ -1,0 +1,12 @@
+.custom-skeleton.p-skeleton {
+    background-color: var(--custom-white-color) !important;
+}
+
+.custom-skeleton.p-skeleton::after {
+    background: linear-gradient(
+        90deg,
+        rgba(255,255,255,0),
+        var(--custom-whiteBack-color),
+        rgba(255,255,255,0)
+    ) !important;
+}

@@ -1,0 +1,47 @@
+.status {
+    display: flex;
+    justify-content: center;
+    padding: 2px 10px;
+    border-radius: 5px;
+    width: 80px;
+    color: #ffffff;
+}
+
+.status_active {
+    background-color: #64d373;
+}
+
+.status_inactive,
+.status_deprecated {
+    background-color: #cab203;
+}
+
+.status_deleted {
+    background-color: #f15b68;
+}
+
+.status_finished {
+    background-color: var(--custom-nevada-outline-color);
+}
+
+.status_notauthenticated {
+    background-color: #f15b68;
+}
+
+.status_authenticated {
+    background-color: #64d373;
+}
+
+.status_authorized {
+    background-color: #64d373;
+}
+
+.status.status_notauthenticated,
+.status.status_authenticated,
+.status_authorized {
+    width: 135px;
+}
+
+.status_deprecated {
+    width: 105px;
+}

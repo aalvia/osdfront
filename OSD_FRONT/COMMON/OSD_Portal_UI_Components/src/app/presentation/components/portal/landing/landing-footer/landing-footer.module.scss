@@ -1,0 +1,56 @@
+.container {
+    position: absolute;
+    bottom: 0px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    width: 100%;
+    padding: 25px 0px;
+    background-color: var(--transparent-btn-color);
+}
+
+.copyrightContainer {
+    margin-left: auto;
+    margin-right: auto;
+    margin-bottom: 10px;
+}
+
+.buttonsContainer {
+    margin-left: auto;
+    margin-right: auto;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+}
+
+@media (max-width: 768px) {
+
+    .container {
+        position: relative;
+    }
+
+    .buttonsContainer {
+        display: none;
+    }
+
+}
+
+@media (max-width: 480px) {
+
+    .container {
+        position: relative;
+    }
+
+
+}
+
+@media (max-width: 376px) {
+
+    .container {
+        position: relative;
+    }
+
+
+}

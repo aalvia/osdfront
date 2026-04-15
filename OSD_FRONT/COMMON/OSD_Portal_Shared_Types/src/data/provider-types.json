@@ -1,0 +1,14 @@
+[
+    {
+        "code": "DENTIST",
+        "name": "Dentist"
+    },
+    {
+        "code": "HYGIENIST",
+        "name": "Hygienist"
+    },
+    {
+        "code": "ADMIN",
+        "name": "Admin"
+    }
+]

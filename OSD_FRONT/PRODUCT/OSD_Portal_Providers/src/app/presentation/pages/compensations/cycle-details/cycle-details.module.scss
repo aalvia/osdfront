@@ -1,0 +1,94 @@
+.Bold {
+    font-weight: bold;
+}
+
+.SectionHeader {
+    @extend .Bold;
+    font-size: 1rem;
+}
+
+.Currency {
+    font-family: 'Chivo Mono', monospace;
+    font-optical-sizing: auto;
+}
+
+.HorizontalSpacer {
+    width: 100%;
+    height: 1.5px;
+    overflow: hidden;
+    position: relative;
+}
+
+.DashedHorizontalSpacer {
+    @extend .HorizontalSpacer;
+    &::after {
+        top: 0;
+        left: 0;
+        width: 100%;
+        content: '';
+        display: block;
+        position: absolute;
+        box-sizing: border-box;
+        border-bottom: 7px dashed #dbdbdb;
+        clip-path: inset(0 0 0 0 round 0);
+    }
+}
+
+.DashedHorizontalSpacerBold {
+    @extend .DashedHorizontalSpacer;
+    height: 3px;
+    &::after {
+        border-color: var(--primary-color);
+    }
+}
+
+.RowHeader {
+    font-size: smaller;
+    align-items: center;
+    padding-block: 0.5rem;
+    justify-content: center;
+}
+
+.ExtraInfoLabel {
+    font-style: italic;
+    font-weight: normal;
+    margin-left: 0.5rem;
+}
+
+.RowFooter {
+    @extend .Currency;
+    @extend .Bold;
+    flex: none;
+    font-size: larger;
+    padding-top: 0.75rem;
+}
+
+.FormulaTable {
+    border-collapse: collapse;
+    font-weight: normal;
+    text-align: center;
+    font-size: small;
+
+    td {
+        padding-inline: 0.5rem;
+    }
+}
+
+.MathSymbol {
+    @extend .Bold;
+    color: var(--primary-color);
+}
+
+.FormulaHint {
+    font-size: 0.6rem;
+    font-style: italic;
+    opacity: 0.7;
+}
+
+.DangerText {
+    color: var(--custom-warning-color);
+}
+
+.SuccessText {
+    color: var(--custom-success-color);
+}

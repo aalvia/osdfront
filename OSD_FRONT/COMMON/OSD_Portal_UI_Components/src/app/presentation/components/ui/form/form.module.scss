@@ -1,0 +1,22 @@
+.container {
+    position: relative;
+}
+
+.column {
+    padding: 5px;
+    padding-left: 5px !important;
+    padding-right: 5px !important;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.fieldContainer {
+    display: flex;
+    flex-direction: row;
+}
+
+.fieldContent {
+    flex: 1;
+    width: 0;
+}

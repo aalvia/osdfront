@@ -1,0 +1,15 @@
+.grid {
+    display: flex;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.gridColumn {
+    padding-left: 0.5rem;
+    padding-right: 0.5rem;
+    background-clip: padding-box;
+}
+
+.item {
+    margin-bottom: 1rem;
+}

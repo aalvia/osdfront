@@ -1,0 +1,120 @@
+.p-password {
+    width: 100%;
+
+    .p-icon-field {
+        width: 100%;
+    }
+}
+
+input,
+input.form-control {
+    border: 1px solid var(--lavender-btn-color);
+    background-color: var(--whiteBackGray-btn-color) !important;
+    width: 100%;
+    font-size: 12px !important;
+}
+
+.p-inputtext {
+    border-radius: 5px !important;
+}
+
+.p-inputmask {
+    border-radius: 5px !important;
+    height: 46px !important;
+}
+
+.p-inputnumber {
+    width: 100% !important;
+}
+
+input:focus,
+input.form-control:focus {
+    outline: none !important;
+    outline-width: 0 !important;
+    box-shadow: none;
+    -moz-box-shadow: none;
+    -webkit-box-shadow: none;
+}
+
+input.p-password-input.p-inputtext.p-component {
+    height: 44px;
+    font-size: 12px !important;
+}
+
+.p-inputtextarea {
+    width: 100%;
+    font-size: 12px !important;
+    border: 1px solid var(--lavender-btn-color) !important;
+    background-color: var(--whiteBackGray-btn-color) !important;
+}
+
+.p-inputswitch {
+    width: 34px !important;
+    height: 22px !important;
+}
+
+.custom-toggle-background .p-inputswitch .p-inputswitch-slider {
+    background: var(--custom-secondary-outline-color-no-opacity) !important;
+    border-radius: 25px !important;
+    border-width: 1px;
+}
+
+.p-inputswitch .p-inputswitch-slider {
+    background: var(--custom-secondary-outline-color) !important;
+    border-radius: 25px !important;
+    border-width: 1px;
+}
+
+.p-inputswitch .p-inputswitch-slider:before {
+    width: 15px !important;
+    height: 15px !important;
+    left: 3px !important;
+    top: 14.7px !important;
+    background: var(--white-btn-color) !important;
+}
+
+.p-inputswitch.p-highlight .p-inputswitch-slider:before {
+    transform: translateX(11px) !important;
+}
+
+.p-inputswitch.p-highlight .p-inputswitch-slider {
+    background: var(--secondary-btn-color) !important;
+}
+
+.custom-input-spinner.p-progress-spinner {
+    width: 20px !important;
+    height: 20px !important;
+    top: -0.1rem !important;
+}
+
+.custom-input-spinner .p-progress-spinner-circle {
+    animation:
+        p-progress-spinner-dash 1.5s ease-in-out infinite,
+        custom-progress-spinner-color 6s ease-in-out infinite;
+}
+
+@keyframes custom-input-spinner {
+    100%,
+    0% {
+        stroke: var(--secondary-btn-color);
+    }
+
+    40% {
+        stroke: var(--disable-btn-color);
+    }
+
+    66% {
+        stroke: var(--disable-btn-color);
+    }
+
+    80%,
+    90% {
+        stroke: var(--secondary-btn-color);
+    }
+}
+
+.custom-phone-number.p-inputmask {
+    background: transparent !important;
+    border: 0 none !important;
+    padding-left: 0px !important;
+}

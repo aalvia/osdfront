@@ -1,0 +1,28 @@
+.container {
+    padding: 20px 40px;
+    background-color: #483d8b;
+    position: absolute;
+    color: #ffffff;
+    font-size: 24px;
+    border-radius: 5px;
+}
+
+.triangle {
+    width: 0; 
+    height: 0; 
+    border-left: 10px solid transparent;
+    border-right: 10px solid transparent;
+    //border-top: 10px solid #1A1B5E;
+    border-top: 5px solid #483d8b;
+    position: absolute;
+}
+
+.triangle_left {
+    bottom: -9px;
+    left: 10px;
+}
+
+.triangle_right {    
+    bottom: -9px;
+    right: 10px;
+}

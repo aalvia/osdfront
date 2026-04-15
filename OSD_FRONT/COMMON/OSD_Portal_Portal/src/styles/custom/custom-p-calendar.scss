@@ -1,0 +1,73 @@
+.p-calendar {
+    width: 100% !important;
+}
+
+.p-calendar-w-btn {
+    border: none !important;
+}
+
+.p-datepicker:not(.p-datepicker-inline) {
+    border: 1px solid var(--lavender-btn-color) !important;
+}
+
+.p-datepicker table > thead > tr > th {
+    font-size: 0.7rem !important;
+}
+
+.p-datepicker table {
+    font-size: 0.7rem !important;
+}
+
+.p-datepicker table > tbody > tr > td {
+    padding: 0 !important;
+}
+
+.p-datepicker .p-datepicker-header .p-datepicker-title .p-datepicker-month {
+    font-size: 0.9rem !important;
+}
+
+.p-datepicker .p-datepicker-header .p-datepicker-title .p-datepicker-year {
+    font-size: 0.9rem !important;
+}
+
+.p-datepicker table td.p-datepicker-today > span.p-highlight {
+    background: var(--lavender-btn-color) !important;
+    color: var(--secondary-btn-color) !important;
+    font-weight: bold !important;
+    border-color: var(--white-btn-color) !important;
+}
+
+.p-datepicker table td > span.p-highlight {
+    color: var(--secondary-btn-color) !important;
+    background-color: var(--text2-btn-color) !important;
+}
+
+.p-datepicker table td > span {
+    color: var(--dark-btn-color) !important;
+}
+
+.p-datepicker table td.p-datepicker-today > span {
+    background: var(--whiteBack-btn-color) !important;
+    color: var(--secondary-btn-color) !important;
+    font-weight: bold !important;
+    border-color: var(--lavender-btn-color) !important;
+    box-shadow: 0 0 5px var(--lavender-btn-color) !important;
+}
+
+.p-calendar-w-btn .p-datepicker-trigger.p-button {
+    background-color: var(--custom-secondary-color) !important;
+}
+
+.p-calendar-w-btn-right .p-inputtext {
+    border-top-right-radius: 0 !important;
+    border-bottom-right-radius: 0 !important;
+}
+
+.p-calendar-w-btn-right .p-datepicker-trigger {
+    border-top-left-radius: 0 !important;
+    border-bottom-left-radius: 0 !important;
+}
+
+.p-datepicker-calendar-container table td > span:has(.p-disabled) {
+    pointer-events: none !important;
+}

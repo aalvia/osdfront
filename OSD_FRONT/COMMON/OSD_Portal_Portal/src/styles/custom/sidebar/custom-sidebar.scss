@@ -1,0 +1,90 @@
+.p-sidebar-mask {
+    padding: 1rem !important;
+    align-items: flex-end !important;
+}
+
+.p-sidebar {
+    margin-bottom: auto !important;
+    max-height: 100% !important;
+    border-radius: 0.5rem !important;
+}
+
+.p-sidebar-right .p-sidebar {
+    max-height: 100% !important;
+    height: auto !important;
+}
+
+.custom-sidebar-management.p-sidebar {
+    width: 25rem !important;
+}
+
+.custom-sidebar-download-compensation.p-sidebar {
+    width: 45vw !important;
+    min-width: 35rem !important;
+}
+
+.custom-sidebar-rate-management.p-sidebar {
+    width: 54rem !important;
+    height: 90% !important
+}
+.custom-sidebar-rate-management.p-sidebar .p-sidebar-header {
+    padding-top: 5px !important; 
+    padding-bottom: 0px !important; 
+    padding-left: 1rem !important;
+    padding-right: 0.50rem !important;
+}
+
+.custom-sidebar-rate-management .p-sidebar-icons {
+    padding-top: 4px;
+    width: 35px;               
+    height: 22px;              
+}
+@media (max-width: 1200px) {
+    .custom-sidebar-rate-management.p-sidebar {
+        width: 45rem !important;
+    }
+}
+
+@media (max-width: 992px) {
+    .custom-sidebar-rate-management.p-sidebar {
+        width: 36rem !important;
+    }
+}
+
+@media (max-width: 768px) {
+    .custom-sidebar-rate-management.p-sidebar {
+        width: 100% !important;
+    }
+}
+
+.custom-sidebar-shard-database.p-sidebar .p-sidebar-header {
+    padding: 0.75rem !important;
+}
+
+.custom-sidebar-shard-database.p-sidebar .p-sidebar-content {
+    overflow: hidden !important;
+    padding: 0 !important;
+}
+
+.custom-sidebar-shard-database.p-sidebar {
+    width: 78rem !important;
+    padding: 0 !important;
+}
+
+@media (max-width: 1500px) {
+    .custom-sidebar-shard-database.p-sidebar {
+        width: 72rem !important;
+    }
+}
+
+@media (max-width: 1200px) {
+    .custom-sidebar-shard-database.p-sidebar {
+        width: 60rem !important;
+    }
+}
+
+@media (max-width: 1000px) {
+    .custom-sidebar-shard-database.p-sidebar {
+        width: 20rem !important;
+    }
+}

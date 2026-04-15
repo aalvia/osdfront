@@ -1,0 +1,24 @@
+.container {
+    display: flex;
+    flex-wrap: wrap;
+    padding: 50px 10px 0px 10px;
+    background-color: var(--white-btn-color);
+    height: 100%;
+    overflow: auto;
+}
+
+.card_content {
+    background-color: var(--white-btn-color);
+}
+
+.card_sidebar {
+    margin-right: 330px !important; /* Desplazar el sidebar de tarjetas */
+}
+
+/* Estilos globales para modificar el comportamiento de los sidebars */
+:global {
+    .card-sidebar {
+        right: 330px !important; /* Posicionar a la izquierda del sidebar principal */
+        z-index: 1001 !important; /* Asegurar que esté por encima */
+    }
+}

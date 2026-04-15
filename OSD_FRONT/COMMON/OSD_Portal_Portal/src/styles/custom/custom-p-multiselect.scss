@@ -1,0 +1,55 @@
+.p-multiselect {
+    border: 1px solid var(--lavender-btn-color) !important;
+    background-color: var(--whiteBackGray-btn-color) !important;
+    border-radius: 5px !important;
+    height: 44px !important;
+}
+
+.p-multiselect-panel {
+    max-width: 220px !important;
+}
+
+/* .p-dropdown-item-label {
+    font-size: 12px !important;
+}
+
+.p-dropdown-label.p-inputtext {
+    font-size: 12px !important;
+    height: 44px !important;
+}
+
+.p-dropdown-empty-message {
+    font-size: 12px !important;
+}
+
+.custom-dropdown-phone-input.p-dropdown .p-dropdown-trigger {
+    display: none !important;
+}
+
+.custom-dropdown-phone-input.p-dropdown {
+    background: transparent !important;
+    border: 0 none !important;
+}
+
+.custom-dropdown-no-trigger.p-dropdown-label {
+    background: transparent !important;
+    border: 0 none !important;
+}
+
+.p-dropdown.client-selector-dropdown {
+    background-color: #FFFFFF !important;
+    border: 0 none;
+    height: 40.81px !important;
+}
+
+.p-dropdown-panel {
+    max-width: 220px !important;
+}
+
+.p-dropdown-panel .p-dropdown-items .p-dropdown-item {
+    overflow-x: auto !important;
+} */
+
+.p-multiselect-item > span {
+    overflow-x: auto !important;
+}

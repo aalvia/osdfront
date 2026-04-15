@@ -1,0 +1,24 @@
+.calendar > .p-button-icon-only {
+    color: white;
+}
+
+.calendarWrapper {
+    position: relative;
+    display: inline-block;
+    width: 100%;
+}
+
+.calendarWithClear {
+    padding-right: 2.5rem !important;
+}
+
+.clearButton {
+    position: absolute;
+    right: 2.2rem;
+    top: 50%;
+    transform: translateY(-50%);
+    padding: 0;
+    height: 1.5rem;
+    width: 1.5rem;
+    z-index: 1;
+}

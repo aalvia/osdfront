@@ -1,0 +1,44 @@
+.vertical_tab_view {
+    display: flex;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    overflow: hidden;
+    min-height: 400px;
+    width: 100%;
+}
+
+.tab_list {
+    display: flex;
+    flex-direction: column;
+    width: 180px;
+    background-color: #f9f9f9;
+    border-right: 1px solid #ddd;
+}
+
+.tab_item {
+    padding: 10px 15px;
+    cursor: pointer;
+    background: none;
+    border: none;
+    text-align: left;
+    font-size: 16px;
+    color: #333;
+    border-bottom: 1px solid #ddd;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.tab_item.active {
+    background-color: #02024A;
+    color: white;
+    font-weight: bold;
+}
+
+.tab_item:hover:not(.active) {
+    background-color: #f0f0f0;
+}
+  
+.tab_content {
+    flex: 1;
+    padding: 20px;
+    overflow-y: auto;
+}

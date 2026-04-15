@@ -1,0 +1,232 @@
+@use './variables.scss';
+@use './custom/custom-colors.scss';
+
+:root {
+    --primary-btn-color: #F768D1;
+    --secondary-btn-color: #02024A;
+    --secondary90-btn-color: #1A1B5E;
+    --secondaryDark-btn-color: #010141;
+    --dark-btn-color: #202020;
+    --nevada-btn-color: #606970;
+    --white-btn-color: #ffffff;
+    --disable-btn-color: #eeeeee;
+    --black-btn-color: #000000;
+    --blue-btn-color: #005eff;
+    --catskillWhite-btn-color: #F1F5F8;
+    --link-btn-color: #0066cc;
+    --botticelli-btn-color: #C8D5E0;
+    --text2-btn-color: #A1A5BE;
+    --grayInactive-btn-color: #192342;
+    --secondaryLine-btn-color: #677191;
+    --warning-btn-color: #F52020;
+    --light-btn-color: #f2f2f2;
+    --lines-btn-color: #DDE2E5;
+    --silver-btn-color: #C4C4C4;
+    --whiteLight-btn-color: #F9FBFF;
+    --whiteBackGray-btn-color: #F1F2F4;
+    --whiteBack-btn-color: #F3F6FF;
+    --lima-btn-color: #82C91D;
+    --success-btn-color: #01BBAC;
+    --alert-btn-color: #FF9549;
+    --transparent-btn-color: transparent;
+    --aliceblue-btn-color: #f0f8ff;
+    --antiquewhite-btn-color: #faebd7;
+    --aqua-btn-color: #00ffff;
+    --aquamarine-btn-color: #7fffd4;
+    --azure-btn-color: #f0ffff;
+    --beige-btn-color: #f5f5dc;
+    --bisque-btn-color: #ffe4c4;
+    --blanchedalmond-btn-color: #ffebcd;
+    --blueviolet-btn-color: #8a2be2;
+    --brown-btn-color: #a52a2a;
+    --burlywood-btn-color: #deb887;
+    --cadetblue-btn-color: #5f9ea0;
+    --chartreuse-btn-color: #7fff00;
+    --chocolate-btn-color: #d2691e;
+    --coral-btn-color: #ff7f50;
+    --cornflowerblue-btn-color: #6495ed;
+    --cornsilk-btn-color: #fff8dc;
+    --crimson-btn-color: #dc143c;
+    --cyan-btn-color: #00ffff;
+    --darkblue-btn-color: #00008b;
+    --darkcyan-btn-color: #008b8b;
+    --darkgoldenrod-btn-color: #b8860b;
+    --darkgray-btn-color: #a9a9a9;
+    --darkgreen-btn-color: #006400;
+    --darkkhaki-btn-color: #bdb76b;
+    --darkmagenta-btn-color: #8b008b;
+    --darkolivegreen-btn-color: #556b2f;
+    --darkorange-btn-color: #ff8c00;
+    --darkorchid-btn-color: #9932cc;
+    --darkred-btn-color: #8b0000;
+    --darksalmon-btn-color: #e9967a;
+    --darkseagreen-btn-color: #8fbc8f;
+    --darkslateblue-btn-color: #483d8b;
+    --darkslategray-btn-color: #2f4f4f;
+    --darkturquoise-btn-color: #00ced1;
+    --darkviolet-btn-color: #9400d3;
+    --deeppink-btn-color: #ff1493;
+    --deepskyblue-btn-color: #00bfff;
+    --dimgray-btn-color: #696969;
+    --dodgerblue-btn-color: #1e90ff;
+    --firebrick-btn-color: #b22222;
+    --floralwhite-btn-color: #fffaf0;
+    --forestgreen-btn-color: #228b22;
+    --fuchsia-btn-color: #ff00ff;
+    --gainsboro-btn-color: #dcdcdc;
+    --ghostwhite-btn-color: #f8f8ff;
+    --gold-btn-color: #ffd700;
+    --goldenrod-btn-color: #daa520;
+    --gray-btn-color: #808080;
+    --green-btn-color: #008000;
+    --greenyellow-btn-color: #adff2f;
+    --honeydew-btn-color: #f0fff0;
+    --hotpink-btn-color: #ff69b4;
+    --indianred-btn-color: #cd5c5c;
+    --indigo-btn-color: #4b0082;
+    --ivory-btn-color: #fffff0;
+    --khaki-btn-color: #f0e68c;
+    --lavender-btn-color: #e6e6fa;
+    --lavenderblush-btn-color: #fff0f5;
+    --lawngreen-btn-color: #7cfc00;
+    --lemonchiffon-btn-color: #fffacd;
+    --lightblue-btn-color: #add8e6;
+    --lightcoral-btn-color: #f08080;
+    --lightcyan-btn-color: #e0ffff;
+    --lightgoldenrodyellow-btn-color: #fafad2;
+    --lightgrey-btn-color: #d3d3d3;
+    --lightgreen-btn-color: #90ee90;
+    --lightpink-btn-color: #ffb6c1;
+    --lightsalmon-btn-color: #ffa07a;
+    --lightseagreen-btn-color: #20b2aa;
+    --lightskyblue-btn-color: #87cefa;
+    --lightslategray-btn-color: #778899;
+    --lightsteelblue-btn-color: #b0c4de;
+    --lightyellow-btn-color: #ffffe0;
+    --lime-btn-color: #00ff00;
+    --limegreen-btn-color: #32cd32;
+    --linen-btn-color: #faf0e6;
+    --magenta-btn-color: #ff00ff;
+    --maroon-btn-color: #800000;
+    --mediumaquamarine-btn-color: #66cdaa;
+    --mediumblue-btn-color: #0000cd;
+    --mediumorchid-btn-color: #ba55d3;
+    --mediumpurple-btn-color: #9370d8;
+    --mediumseagreen-btn-color: #3cb371;
+    --mediumslateblue-btn-color: #7b68ee;
+    --mediumspringgreen-btn-color: #00fa9a;
+    --mediumturquoise-btn-color: #48d1cc;
+    --mediumvioletred-btn-color: #c71585;
+    --midnightblue-btn-color: #191970;
+    --mintcream-btn-color: #f5fffa;
+    --mistyrose-btn-color: #ffe4e1;
+    --moccasin-btn-color: #ffe4b5;
+    --navajowhite-btn-color: #ffdead;
+    --navy-btn-color: #000080;
+    --oldlace-btn-color: #fdf5e6;
+    --olive-btn-color: #808000;
+    --olivedrab-btn-color: #6b8e23;
+    --orange-btn-color: #ffa500;
+    --orangered-btn-color: #ff4500;
+    --orchid-btn-color: #da70d6;
+    --palegoldenrod-btn-color: #eee8aa;
+    --palegreen-btn-color: #98fb98;
+    --paleturquoise-btn-color: #afeeee;
+    --palevioletred-btn-color: #d87093;
+    --papayawhip-btn-color: #ffefd5;
+    --peachpuff-btn-color: #ffdab9;
+    --peru-btn-color: #cd853f;
+    --pink-btn-color: #ffc0cb;
+    --plum-btn-color: #dda0dd;
+    --powderblue-btn-color: #b0e0e6;
+    --purple-btn-color: #800080;
+    --rebeccapurple-btn-color: #663399;
+    --red2-btn-color: #ff0000;
+    --rosybrown-btn-color: #bc8f8f;
+    --royalblue-btn-color: #4169e1;
+    --saddlebrown-btn-color: #8b4513;
+    --salmon-btn-color: #fa8072;
+    --sandybrown-btn-color: #f4a460;
+    --seagreen-btn-color: #2e8b57;
+    --seashell-btn-color: #fff5ee;
+    --sienna-btn-color: #a0522d;
+    --silver2-btn-color: #c0c0c0;
+    --skyblue-btn-color: #87ceeb;
+    --slateblue-btn-color: #6a5acd;
+    --slategray-btn-color: #708090;
+    --snow-btn-color: #fffafa;
+    --springgreen-btn-color: #00ff7f;
+    --steelblue-btn-color: #4682b4;
+    --tan-btn-color: #d2b48c;
+    --teal-btn-color: #008080;
+    --thistle-btn-color: #d8bfd8;
+    --tomato-btn-color: #ff6347;
+    --turquoise-btn-color: #40e0d0;
+    --violet-btn-color: #ee82ee;
+    --wheat-btn-color: #f5deb3;
+    --whitesmoke-btn-color: #f5f5f5;
+    --yellow-btn-color: #ffff00;
+    --yellowgreen-btn-color: #9acd32;
+    --alert2-btn-color: #F2CE12;
+    --seaBlue-btn-color: #005F97;
+    --mediumElectricBlue-btn-color: #005890;
+    --darkCelurean-btn-color: #0257a1;
+    --information-btn-color: #0078E8;
+    --complementary-btn-color: #F5DBF8;
+    --zambezi-btn-color: #5c5656;
+    --alabaster-btn-color: #F9F9F9;
+}
+
+@font-face {
+    font-family: Poppins400;
+    font-style: italic;
+    font-weight: 400;
+    src: url(#/assets/fonts/Poppins/Poppins-Regular.ttf) format('truetype');
+    font-display: swap;
+}
+
+@font-face {
+    font-family: Poppins300;
+    font-weight: 300;
+    src: url(#/assets/fonts/Poppins/Poppins-Light.ttf) format('truetype');
+    font-display: swap;
+}
+
+@font-face {
+    font-family: Poppins500;
+    font-weight: 500;
+    src: url(#/assets/fonts/Poppins/Poppins-Medium.ttf) format('truetype');
+    font-display: swap;
+}
+
+@font-face {
+    font-family: Poppins600;
+    font-weight: 600;
+    src: url(#/assets/fonts/Poppins/Poppins-SemiBold.ttf) format('truetype');
+    font-display: swap;
+}
+
+@font-face {
+    font-family: Poppins700;
+    font-weight: 700;
+    src: url(#/assets/fonts/Poppins/Poppins-Bold.ttf) format('truetype');
+    font-display: swap;
+}
+
+@font-face {
+    font-family: Poppins800;
+    font-weight: 800;
+    src: url(#/assets/fonts/Poppins/Poppins-ExtraBold.ttf) format('truetype');
+    font-display: swap;
+}
+
+body {
+    margin: 0;
+    /*Tamaño de fuente personalizado*/
+    font-size: 12px;
+    font-family: Poppins, 'Segoe UI', 'Roboto', 'Oxygen',
+        'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+        sans-serif !important;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}

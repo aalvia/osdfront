@@ -1,0 +1,32 @@
+.custom-accordion .p-accordion-header-text {
+    font-size: 0.75rem !important;
+}
+
+.custom-accordion .p-accordion-header .p-accordion-header-link {
+    padding: 5px !important;
+}
+
+.custom-accordion .p-accordion-tab .p-accordion-content {
+    padding: 0 !important;
+}
+
+.custom-accordion .p-accordion-header .p-accordion-header-link .p-accordion-toggle-icon {
+    width: 0.75rem !important;
+    height: 0.75rem !important;
+}
+
+.custom-accordion.accordion-transparent .p-accordion-tab .p-accordion-content {
+    background-color: transparent;
+}
+
+.custom-accordion.accordion-transparent .p-accordion-header .p-accordion-header-link {
+    background-color: transparent;
+}
+
+.custom-accordion.accordion-transparent .p-accordion-header:not(.p-disabled).p-highlight .p-accordion-header-link {
+    background: transparent;
+    border-color: transparent;
+    color: rgba(0, 0, 0, 0.87);
+    border-bottom-right-radius: 0;
+    border-bottom-left-radius: 0;
+}

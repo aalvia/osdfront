@@ -1,0 +1,35 @@
+.container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100%;
+    text-align: center;
+}
+
+.content {
+    max-width: 600px;
+    padding: 2rem;
+    margin: 3rem;
+    background-color: var(--white-btn-color);
+}
+
+.image {
+    max-width: 150px;
+    margin-bottom: 1.5rem;
+}
+
+.title {
+    font-size: 1.75rem;
+    color: var(--dark-btn-color);
+    margin-bottom: 0.5rem;
+}
+
+.message {
+    font-size: 1rem;
+    color: var(--text2-btn-color);
+    margin-bottom: 1.5rem;
+}
+
+.actions .p-button {
+    margin: 0.5rem;
+}

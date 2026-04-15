@@ -1,0 +1,30 @@
+.custom-advance-sidebar.p-sidebar {
+    transform: translate3d(22rem, 0, 0) !important;
+    transition: transform 0.3s ease-in-out;
+}
+
+.custom-advance-sidebar.p-sidebar.p-sidebar-enter-done {
+    transform: translate3d(-20rem, 0, 0) !important;
+}
+
+.custom-advance-sidebar.p-sidebar.p-sidebar-exit {
+    transform: translate3d(22rem, 0, 0) !important;
+}
+
+@media (max-width: 768px) {
+    .custom-advance-sidebar.p-sidebar.p-sidebar-enter-done {
+        transform: translate3d(-10rem, 0, 0) !important;
+    }
+}
+
+@media (max-width: 480px) {
+    .custom-advance-sidebar.p-sidebar.p-sidebar-enter-done {
+        transform: translate3d(-5rem, 0, 0) !important;
+    }
+}
+
+@media (max-width: 376px) {
+    .custom-advance-sidebar.p-sidebar.p-sidebar-enter-done {
+        transform: translate3d(0rem, 0, 0) !important;
+    }
+}

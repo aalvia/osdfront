@@ -1,0 +1,28 @@
+.scroll_button {
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    width: 30px;
+}
+
+.scroll_icon {
+    font-size: 20px;
+}
+
+.prev_button {
+    justify-content: flex-start;
+}
+
+.next_button {
+    justify-content: flex-end;
+}
+
+.section_scroll {
+    overflow-x: scroll;
+}
+
+.section_scroll::-webkit-scrollbar {
+    width: 8px; /* Tamaño del scroll en vertical */
+    height: 8px; /* Tamaño del scroll en horizontal */
+    display: none; /* Ocultar scroll */
+}

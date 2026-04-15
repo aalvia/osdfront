@@ -1,0 +1,39 @@
+.p-tabview-nav-container {
+    z-index: 1 !important;
+}
+
+.p-tabview-panels {
+    width: 100% !important;
+    height: 100% !important;
+    position: relative !important;
+    display: flex !important;
+    flex-direction: column !important;
+    flex-grow: 1 !important;
+    overflow: hidden !important;
+}
+
+.custom-tab-nav-container .p-tabview-nav-container {
+    display: none;
+}
+
+.p-tabview-title {
+    font-size: 12px !important;
+}
+
+.p-tabview .p-tabview-nav {
+    background-color: var(--transparent-btn-color) !important;
+    border-width: 0px !important;
+}
+
+.p-tabview .p-tabview-nav li .p-tabview-nav-link {
+    background-color: var(--transparent-btn-color) !important;
+}
+
+.p-tabview .p-tabview-nav li.p-highlight .p-tabview-nav-link {
+    background-color: var(--white-btn-color) !important;
+    border-top-right-radius: 10px !important;
+    border-top-left-radius: 10px !important;
+    box-shadow: 0 0 10px var(--lavender-btn-color) !important;
+    transition: transform 0.2s ease-out, box-shadow 0.2s ease !important;
+    overflow: hidden !important;
+}

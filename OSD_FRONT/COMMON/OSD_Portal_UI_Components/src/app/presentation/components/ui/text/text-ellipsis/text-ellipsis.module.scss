@@ -1,0 +1,29 @@
+.container {
+    display: grid;
+    flex: 1;
+    flex-direction: column;
+}
+
+.text {
+    color: var(--dark-btn-color);
+    font-size: 12px;
+    padding-right: 0px !important;
+    display: -webkit-box;
+    -webkit-line-clamp: var(--line-clamp, 1);
+    -webkit-box-orient: vertical;
+    overflow-wrap: break-word;
+    overflow: hidden;
+    hyphens: auto;
+    margin-right: auto;
+    // Automatically use "word-break: break-all" for single-lines
+    // (https://css-tricks.com/css-switch-case-conditions)
+    --is-single-line: 1 - Clamp(0, Calc(var(--line-clamp) - 1), var(--line-clamp));
+    --delay: Calc(-1s * (var(--is-single-line, 1) - 1));
+    animation: states 1s var(--delay) paused;
+
+    @keyframes states {
+        0% {
+            word-break: break-all;
+        }
+    }
+}

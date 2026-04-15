@@ -1,0 +1,27 @@
+.container {
+    padding: 0.75rem 0.75rem !important;
+    transition: background-color 0.2s, border-color 0.2s, color 0.2s, box-shadow 0.2s, background-size 0.2s cubic-bezier(0.64, 0.09, 0.08, 1) !important;
+    border-radius: 5px !important;
+    border: 1px solid var(--lavender-btn-color) !important;
+    background-color: var(--whiteBackGray-btn-color) !important;
+    width: 100%;
+    font-size: 12px !important;
+}
+
+.placeholder {
+    color: rgba(0, 0, 0, 0.55) !important;
+    font-weight: 400;
+}
+
+.item {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+}
+
+.leftItem {
+    flex: 1;
+    text-align: left;
+}

@@ -1,0 +1,13 @@
+.custom-p-chips .p-chips-input-token input {
+    background-color: transparent !important;
+}
+
+.custom-p-chips.p-chips:not(.p-disabled):hover .p-chips-multiple-container {
+    border-color: var(--lavender-btn-color) !important;
+}
+
+.custom-p-chips.p-chips:not(.p-disabled):focus .p-chips-multiple-container,
+.custom-p-chips.p-chips:not(.p-disabled).p-focus .p-chips-multiple-container,
+.custom-p-chips.p-chips:not(.p-disabled).p-inputwrapper-focus .p-chips-multiple-container {
+    border-color: var(--text2-btn-color) !important;
+}

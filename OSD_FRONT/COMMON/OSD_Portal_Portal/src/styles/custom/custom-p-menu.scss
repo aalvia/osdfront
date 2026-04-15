@@ -1,0 +1,47 @@
+.p-menu {
+    padding: 0 !important;
+}
+
+.p-menu.p-menu-overlay {
+    border-radius: 5px !important;
+    box-shadow: 0 8px 20px var(--lavender-btn-color) !important;
+}
+
+.p-menuitem-content {
+    white-space: nowrap !important;
+    font-size: 12px;
+    border-radius: 5px;
+}
+
+.p-menu .p-menuitem .p-menuitem-link:focus {
+    background: rgba(52, 108, 43, 0) !important;
+}
+
+.p-menu .p-menuitem .p-menuitem-link:hover {
+    opacity: 0.5;
+}
+
+.p-menu .p-menuitem:not(.p-highlight):not(.p-disable).p-focus > .p-menuitem-content {
+    background: rgba(0, 0, 0, 0) !important;
+}
+
+.p-menu.p-menu-overlay {
+    width: auto !important;
+}
+
+.btn-icon-menu.p-menu .p-menuitem > .p-menuitem-content .p-menuitem-link .p-menuitem-icon {
+    color: rgba(0, 0, 0, 0.6);
+    margin-right: 0.5rem;
+    font-size: 14px;
+}
+
+ul.p-submenu-list {
+    border-radius: 5px !important;
+    box-shadow: 0 8px 20px var(--lavender-btn-color) !important;
+}
+
+.p-tieredmenu.p-tieredmenu-overlay {
+    border-radius: 5px !important;
+    box-shadow: 0 8px 20px var(--lavender-btn-color) !important;
+    max-height: 20rem !important;
+}

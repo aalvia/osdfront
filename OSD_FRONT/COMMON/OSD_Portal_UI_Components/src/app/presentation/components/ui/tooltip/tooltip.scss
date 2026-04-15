@@ -1,0 +1,26 @@
+.rc-tooltip {
+    opacity: 1; // Control using "container" prop
+    z-index: 1101; // Same as old tooltip
+    background-color: transparent;
+}
+
+.rc-tooltip-inner {
+    border: none;
+    min-height: auto;
+    padding: 0.5rem;
+    font-size: 0.7rem;
+    border-radius: 10px;
+    color: var(--custom-white-color);
+    background: var(--dark-btn-color);
+    box-shadow: 0 0 5px var(--dark-btn-color) !important;
+    transition:
+        transform 0.2s ease-out,
+        box-shadow 0.2s ease !important;
+}
+
+.rc-tooltip-placement-top .rc-tooltip-arrow,
+.rc-tooltip-placement-topLeft .rc-tooltip-arrow,
+.rc-tooltip-placement-topRight .rc-tooltip-arrow {
+    margin-left: 0px;
+    border-top-color: var(--dark-btn-color);
+}

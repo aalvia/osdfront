@@ -1,0 +1,14 @@
+{
+    "tabWidth": 4,
+    "singleQuote": true,
+    "trailingComma": "es5",
+    "printWidth": 120,
+    "overrides": [
+        {
+            "files": ["*.mutation.ts", "*.query.ts"],
+            "options": {
+                "printWidth": 200
+            }
+        }
+    ]
+}

@@ -1,0 +1,179 @@
+
+.main_container {
+    background-color: var(--whiteBack-btn-color);
+    overflow: hidden;
+}
+.container {
+    background: #02024A;
+    position: relative;
+    //background: linear-gradient(45deg, #02024A, #F768D1);
+    
+    img {
+        width: 100%;
+        height: 100%;
+        object-fit: contain;
+    }
+}
+
+.auth_float_message_left {
+    left: 40px;
+    top: 20px;
+}
+
+.auth_float_message_right {
+    right: 40px;
+    bottom: 20px;
+}
+
+.card {
+    display: flex;
+    flex-direction: row-reverse;
+    width: 900px;
+    max-width: 100%;
+    min-height: 480px;
+    background-color: #fff;
+    border-radius: 15px;
+    box-shadow: 0 0 30px var(--lavender-btn-color);
+    transition: transform 0.2s ease-out, box-shadow 0.2s ease;
+    overflow: hidden;
+}
+
+.image {
+    width: 60%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #02024A;
+    transition: all 0.6s ease-in-out;
+    border-radius: 75px 0 0 0px;
+    position: relative;
+}
+
+.image img {
+    width: 80%;
+    height: 100%;
+}
+
+.form {
+    width: 40%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+p {
+    font-size: 12;
+    margin-bottom: 20;
+    margin-top: 0;
+}
+
+.textImg {
+    position: absolute;
+    top: 75%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-size:14px;
+    color: white;
+}
+
+@media screen and (min-width: 768px) {
+  .main_container .auth_card_column {
+    width: 38.6667%;
+  }
+}
+
+@media screen and (max-width: 768px) {
+  .main_container .leftSection {
+    display: none;
+  }
+}
+
+@media (max-width: 768px) {
+    .container {
+        background-color: var(--whiteBack-btn-color);            
+    }
+    .card {
+        flex-direction: column;
+        width: 90%;
+        margin: 0;   
+    }
+
+    .image {
+        width: 100%;
+        height: 300px;
+        border-radius: 0px 0px 100px 0px;
+    }
+
+    .form {
+        width: 100%;
+    }
+
+    .textImg {
+        top: 90%; 
+        left: 50%; 
+        font-size: 11px;
+    }
+
+}
+
+@media (max-width: 480px) {
+
+    .form {
+        justify-content: normal;
+        align-items: normal;
+        height: 55vh;
+    }
+
+    .card {
+        justify-content: normal;
+        border-radius: 0;
+        box-shadow: 0 0 0 var(--lavender-btn-color);
+        width: 100%;
+        flex: 1;
+    }
+
+    .image {
+        height: 350px;
+    }
+
+    .textImg {
+        top: 80%; 
+        left: 50%; 
+        font-size: 11px;
+    }
+
+}
+
+@media (max-width: 376px) {
+
+    .textImg {
+        top: 90%; 
+        left: 50%; 
+        font-size: 11px;
+    }
+
+}
+
+.leftSection {
+    flex: 1;
+}
+
+.logo_section {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 2rem 1rem 0 1rem;
+    box-sizing: border-box;
+
+    img {
+        object-fit: contain;
+    }
+}
+
+.leftSection iframe {
+    width: 100%;
+    height: 100%;
+    border: none;
+    overflow: hidden;
+}

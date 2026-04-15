@@ -1,0 +1,37 @@
+@mixin generate-checkbox-theme($theme) {
+    .cb-#{$theme} {
+        .p-checkbox-box {
+            border-color: var(--custom-#{$theme}-color) !important;
+            background: var(--custom-white-color) !important;
+
+            &:hover {
+                border-color: var(--custom-#{$theme}-hover-color) !important;
+            }
+
+            &.p-focus {
+                box-shadow: 0 0 0 0.2rem var(--custom-#{$theme}-outline-color) !important;
+            }
+        }
+
+        &:hover .p-checkbox-box {
+            border-color: var(--custom-#{$theme}-hover-color) !important;
+        }
+
+        &.p-highlight .p-checkbox-box {
+            background: var(--custom-#{$theme}-active-color) !important;
+            border-color: var(--custom-#{$theme}-color) !important;
+        }
+
+        .p-checkbox-icon {
+            color: var(--custom-white-color) !important;
+        }
+    }
+}
+
+/** Add more custom-colors if is required */
+$checkbox-themes: primary, secondary;
+
+@each $theme in $checkbox-themes {
+    @include generate-checkbox-theme($theme);
+}
+

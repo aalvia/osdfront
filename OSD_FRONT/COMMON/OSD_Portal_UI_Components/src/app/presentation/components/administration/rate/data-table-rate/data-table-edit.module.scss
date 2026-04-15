@@ -1,0 +1,12 @@
+.p-row-editor-save .p-row-editor-save-icon {
+    display: none;
+  }
+  
+  .p-row-editor-save::before {
+    content: '💾';
+    font-size: 14px;
+    color: green;
+    display: inline-block;
+    vertical-align: middle;
+  }
+  

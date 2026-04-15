@@ -1,0 +1,17 @@
+.container {
+    display: flex;
+    flex-direction: row;
+    padding: 10px;
+    align-items: center;
+}
+
+.content {
+    flex: 1
+}
+
+.button {
+    padding: 0rem 0rem !important;
+    background-color: var(--transparent-btn-color) !important;
+    min-width: 0rem !important;
+    color: var(--dark-btn-color) !important;
+}

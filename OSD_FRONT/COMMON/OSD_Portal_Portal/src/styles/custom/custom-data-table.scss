@@ -1,0 +1,250 @@
+.data-table .p-datatable-table {
+    font-size: 12px !important;
+}
+
+.data-table .p-datatable-header {
+    background-color: var(--white-btn-color) !important;
+}
+
+.data-table.p-datatable > .p-datatable-wrapper > .p-datatable-table > .p-datatable-thead > tr > th {
+    background: var(--white-btn-color) !important;
+}
+
+.p-datatable .p-datatable-header {
+    border: 0px solid !important;
+}
+
+.p-datatable .p-datatable-thead > tr > th {
+    border: 1px solid var(--lavender-btn-color) !important;
+    border-width: 0 0 1px 0 !important;
+}
+
+.p-datatable .p-datatable-tbody > tr > td {
+    border: 1px solid var(--lavender-btn-color) !important;
+    border-width: 0 0 1px 0 !important;
+}
+
+.journal-editable-table .p-datatable-table {
+    flex: none !important;
+}
+
+.journal-editable-table.p-datatable .p-datatable-tbody > tr > td {
+    padding: 0.4rem 0.75rem;
+}
+
+.data-table .p-datatable-tbody > tr:not(.osd-datatable-row-loading) {
+    background-color: var(--white-btn-color) !important;
+    height: 15px !important;
+}
+
+.data-table .p-datatable-tbody > tr:nth-child(even):not(.osd-datatable-row-loading) {
+    background-color: var(--white-btn-color) !important;
+}
+
+.p-datatable .osd-datatable-row-loading {
+    background: var(--disable-btn-color) !important;
+    cursor: wait !important;
+}
+
+.data-table .p-component-overlay {
+    background-color: var(--white-btn-color) !important;
+    transition-duration: 0.2s !important;
+    opacity: 0.6 !important;
+}
+
+.unstyle-data-table .p-datatable-header {
+    background-color: var(--white-btn-color) !important;
+}
+
+.unstyle-data-table.p-datatable > .p-datatable-wrapper > .p-datatable-table > .p-datatable-thead > tr > th {
+    background: var(--white-btn-color) !important;
+}
+
+.unstyle-data-table .p-datatable-tbody > tr {
+    background-color: var(--white-btn-color) !important;
+}
+
+.unstyle-data-table .p-datatable-tbody > tr:nth-child(even) {
+    background-color: var(--white-btn-color) !important;
+}
+
+.unstyle-data-table.os-data-table-selectable .p-datatable-tbody > tr.p-highlight {
+    background: rgba(209, 209, 239) !important;
+    color: #02024a;
+}
+
+.none-style-data-table .p-datatable-header {
+    background-color: var(--white-btn-color) !important;
+    padding: 0 !important;
+}
+
+.none-style-data-table.p-datatable > .p-datatable-wrapper > .p-datatable-table > .p-datatable-thead > tr > th {
+    background: var(--white-btn-color) !important;
+}
+
+.none-style-data-table .p-datatable-tbody > tr {
+    background-color: var(--white-btn-color) !important;
+}
+
+.none-style-data-table .p-datatable-tbody > tr:nth-child(even) {
+    background-color: var(--white-btn-color) !important;
+}
+
+.datatable-providers .p-datatable-row-expansion > td {
+    padding: 0rem !important;
+}
+
+.datatable-providers .p-datatable .p-datatable-row-expansion > td {
+    padding: 0rem 0.75rem;
+}
+
+.datatable-providers .p-datatable-scrollable-table > .p-datatable-thead {
+    z-index: 13 !important; // Loading dialog has z-index 10
+}
+
+.datatable-providers .p-datatable .p-datatable-row-expansion {
+    z-index: 11 !important; // Loading dialog has z-index 10
+}
+
+.datatable-providers .p-datatable tr:has(.p-row-toggler):not(.p-datatable-row-expansion) {
+    position: sticky;
+    z-index: 12; // Loading dialog has z-index 10
+    top: 43px;
+}
+
+.datatable-providers-inner-expander .p-datatable tr:has(.p-row-toggler):not(.p-datatable-row-expansion) {
+    position: sticky;
+    z-index: 11; // Loading dialog has z-index 10
+    top: 0px;
+}
+
+.p-datatable tr td div.row-header {
+    background-color: var(--white-btn-color);
+    border: 1px solid var(--lavender-btn-color) !important;
+    border-width: 0 0 1px 0 !important;
+}
+
+.p-datatable tr td div.row-footer {
+    background-color: var(--white-btn-color);
+    border: 1px solid var(--lavender-btn-color) !important;
+    border-width: 1px 0 0 0 !important;
+}
+
+.p-datatable-flex-scrollable > .p-datatable-wrapper {
+    width: 100% !important;
+    height: 100% !important;
+    position: relative !important;
+    display: flex !important;
+    flex-direction: column;
+    flex-grow: 1 !important;
+}
+
+.p-virtualscroller {
+    flex: 1 !important;
+}
+
+.p-datatable .p-datatable-footer {
+    padding: 0 !important;
+}
+
+.p-datatable .p-datatable-tbody > tr.p-datatable-emptymessage > td:last-child {
+    border: 0 !important;
+    text-align: left;
+}
+
+.p-datatable .p-datatable-tbody > tr > td.p-frozen-column:last-child {
+    padding: 0.2rem !important;
+    display: table-cell !important;
+}
+
+.datatable-providers .p-datatable-tbody > tr > td.p-frozen-column:last-child {
+    z-index: 2 !important;
+}
+
+.p-datatable.table-without-actions .p-datatable-tbody > tr > td:last-child {
+    text-align: left;
+    padding: 0.75rem 0.75rem !important;
+}
+
+.no-main-header .p-datatable-thead {
+    display: none !important;
+}
+
+.custom-no-main-header .p-datatable-thead {
+    display: none !important;
+}
+
+.custom-row-expansion .p-datatable-scrollable-table > .p-datatable-thead {
+    z-index: 13 !important; // Loading dialog has z-index 10
+}
+
+.custom-row-expansion .p-datatable .p-datatable-row-expansion {
+    z-index: 11 !important; // Loading dialog has z-index 10
+}
+
+.custom-row-expansion .p-datatable-tbody > tr:not(.p-datatable-row-expansion):has(.p-row-toggler) > td:first-child {
+    padding: 0 0 0 0.45rem !important;
+}
+
+.custom-row-expansion .p-datatable-row-expansion > td {
+    padding: 1rem 0 !important;
+    border-top: 1px solid rgba(0, 0, 0, 0.03) !important;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.03) !important;
+}
+
+.custom-row-expansion .p-datatable-row-expansion {
+    background-color: rgba(0, 0, 0, 0.02) !important;
+    box-shadow:
+        inset 0 10px 10px -10px rgba(0, 0, 0, 0.1),
+        inset 0 -10px 10px -10px rgba(0, 0, 0, 0.1) !important;
+}
+
+.custom-row-expansion .p-datatable-row-expansion .p-datatable-tbody > tr:last-child > td {
+    border-bottom: none !important;
+}
+
+.custom-row-expansion .p-datatable tr:has(.p-row-toggler):not(.p-datatable-row-expansion) {
+    z-index: 12 !important; // Loading dialog has z-index 10
+    top: 43px !important;
+}
+
+.custom-row-expansion-inner-expander .p-datatable tr:has(.p-row-toggler):not(.p-datatable-row-expansion) {
+    z-index: 11 !important; // Loading dialog has z-index 10
+    top: 0px !important;
+}
+
+.custom-row-expansion .p-datatable-tbody > tr > td.p-frozen-column:last-child {
+    z-index: 2 !important;
+}
+
+.p-datatable .non-expandable-row .p-row-toggler {
+    visibility: hidden !important;
+    pointer-events: none !important;
+}
+
+.p-datatable .non-expandable-row td:first-child {
+    /* Si el toggler está en la primera columna */
+    padding: 0 !important;
+}
+
+.condensed-rows > div > .p-datatable > .p-datatable-wrapper > table > tbody > tr > td:not(:has(table)) {
+    padding: 0.3rem 0.3rem !important;
+}
+
+.p-dialog-default .deductions-table {
+    max-height: calc(100vh - 300px);
+}
+
+.p-dialog-maximized .deductions-table {
+    max-height: calc(100vh - 120px);
+}
+
+.p-dialog-default .deductions-table-editable {
+    max-height: calc(100vh - 250px); // Extra space for bottom buttons
+}
+
+.p-dialog-maximized .deductions-table-editable {
+    max-height: calc(100vh - 175px); // Extra space for bottom buttons
+}
+
+.osd-highlight-row > td { background-color: #E6E9FF !important; }

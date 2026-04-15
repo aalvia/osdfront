@@ -1,0 +1,29 @@
+.StatusBadge {
+    font-size: 12px;
+    font-weight: 700;
+    text-align: center;
+    border-radius: 5px;
+    padding: 0.4em 0.6rem;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+    word-break: auto-phrase;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.CycleTypesContainer {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.3rem;
+}
+
+.CycleTypeBadge {
+    font-size: 12px;
+    font-weight: 500;
+    padding: 0.2em 0.5rem;
+    border-radius: 3px;
+    color: white;
+    background-color: var(--primary-color);
+    text-transform: capitalize;
+}

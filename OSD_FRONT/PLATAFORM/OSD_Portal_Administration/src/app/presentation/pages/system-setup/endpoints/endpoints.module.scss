@@ -1,0 +1,12 @@
+.container {
+    display: flex;
+    flex-direction: row;
+    padding: 10px;
+    background-color: var(--white-btn-color);
+    overflow: auto;
+    height: 100%;
+}
+
+.card_content {
+    background-color: var(--white-btn-color);
+}

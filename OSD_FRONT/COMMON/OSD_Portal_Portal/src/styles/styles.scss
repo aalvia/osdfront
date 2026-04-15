@@ -1,0 +1,236 @@
+@use './index.scss';
+@use './custom/custom-breakpoints.scss';
+@use './custom/toast/toast.scss';
+@use './custom/custom-p-menu.scss';
+@use './custom/custom-p-dropdown.scss';
+@use './custom/custom-p-multiselect.scss';
+@use './custom/custom-p-input.scss';
+@use './custom/custom-p-calendar.scss';
+@use './custom/custom-p-autocomplete.scss';
+@use './custom/custom-data-table.scss';
+@use './custom/custom-tab.scss';
+@use './custom/custom-dialog.scss';
+@use './custom/sidebar/custom-sidebar.scss';
+@use './custom/sidebar/sidebar-child-2.scss';
+@use './custom/custom-p-checkbox.scss';
+@use './custom/custom-p-button.scss';
+@use './custom/custom-p-accordion.scss';
+@use './custom/custom-p-chips.scss';
+@use './custom/custom-p-skeleton.scss';
+
+body {
+    height: 100dvh;
+}
+
+.main-container {
+    height: 100%;
+}
+
+p {
+    padding-right: 0px !important;
+}
+
+button.p-button {
+    font-size: 12px !important;
+}
+
+span {
+    overflow-wrap: break-word;
+    word-wrap: break-word;
+    word-break: break-word;
+}
+
+::-webkit-scrollbar {
+    width: 6px;
+
+    height: 6px;
+}
+
+::-webkit-scrollbar-track {
+    background-color: var(--custom-transparent-color);
+
+    border-radius: 5px;
+}
+
+::-webkit-scrollbar-thumb {
+    background-color: #e5e7eb;
+
+    border-radius: 5px;
+
+    transition:
+        background-color 0.3s ease,
+        transform 0.2s ease;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background-color: #555;
+
+    transform: scale(1.1);
+}
+
+/* Para el scroll horizontal */
+::-webkit-scrollbar-horizontal {
+    height: 6px;
+}
+
+/* Para el scroll vertical */
+::-webkit-scrollbar-vertical {
+    width: 6px;
+}
+
+@keyframes fadeIn {
+    to {
+        opacity: 1;
+    }
+}
+
+.fadeIn {
+    opacity: 0;
+    animation: fadeIn 1s ease-in forwards;
+}
+
+.css-wlra1l {
+    border-radius: 5px !important;
+    box-shadow: 0 8px 20px var(--lavender-btn-color) !important;
+}
+
+.p-button.p-button-lg {
+    &.btn-icon .p-button-icon {
+        font-size: 14px !important;
+    }
+}
+
+.p-button.p-button-lg.btn-icon-18 {
+    &.btn-icon .p-button-icon {
+        font-size: 18px !important;
+    }
+}
+
+.p-button {
+    justify-content: center;
+}
+
+.custom-btn-icon.p-button.p-button-lg .p-button-icon {
+    font-size: 12px !important;
+}
+
+.custom-progress-spinner .p-progress-spinner-circle {
+    animation:
+        p-progress-spinner-dash 1.5s ease-in-out infinite,
+        custom-progress-spinner-color 6s ease-in-out infinite;
+}
+
+@keyframes custom-progress-spinner-color {
+    100%,
+    0% {
+        stroke: var(--secondary-btn-color);
+    }
+
+    40% {
+        stroke: var(--disable-btn-color);
+    }
+
+    66% {
+        stroke: var(--disable-btn-color);
+    }
+
+    80%,
+    90% {
+        stroke: var(--secondary-btn-color);
+    }
+}
+
+.shadowContent {
+    border-radius: 5px;
+    box-shadow: 0 0 10px var(--lavender-btn-color) !important;
+    transition:
+        transform 0.2s ease-out,
+        box-shadow 0.2s ease !important;
+    overflow: hidden !important;
+}
+
+.textEllipsisContainer {
+    width: 100%;
+    max-width: 300px;
+    display: flex;
+    align-items: center;
+}
+
+.textEllipsis {
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 3;
+}
+
+.p-tabview .p-tabview-panels {
+    padding: 0 !important;
+    background: var(--transparent-btn-color) !important;
+}
+
+.p-sidebar .p-sidebar-header {
+    padding: 1rem 3rem 0 3rem !important;
+}
+
+.mainContainer {
+    width: 100%;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+    overflow: auto;
+    container-type: inline-size;
+    container-name: mainContainer;
+}
+
+.cardMainContainer {
+    width: 100%;
+    max-height: 10rem;
+    overflow: auto;
+    display: block;
+}
+
+iframe {
+    border-width: 0px !important;
+}
+
+.p-avatar.p-avatar-lg {
+    width: 2rem !important;
+    height: 2rem !important;
+}
+
+.p-inputtext.StripeElement {
+    display: block;
+    margin: 10px 0 20px 0;
+    max-width: 500px;
+    padding: 10px 14px;
+    font-size: 1em;
+    outline: 0;
+    background: white;
+    border: 1px solid var(--lavender-btn-color);
+    background-color: var(--whiteBackGray-btn-color);
+    width: 100%;
+}
+
+.alert-custom-message-container {
+    text-align: center;
+    margin: 0.5rem;
+
+    p.alert-custom-text {
+        margin: 0px;
+    }
+}
+
+.css-12w9als {
+    white-space: normal !important;
+}
+
+[data-highcharts-chart] {
+    overflow: visible !important;
+}
+
+.p-progressbar .p-progressbar-value {
+    border-radius: 5rem !important;
+}

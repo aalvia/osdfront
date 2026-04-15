@@ -1,0 +1,25 @@
+.container {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+}
+
+.content {
+    flex: 1;
+    text-align: left;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    display: -webkit-box;
+    -webkit-line-clamp: 1;
+    -webkit-box-orient: vertical;
+    max-width: 300px;
+}
+
+.button {
+    padding: 0rem 0rem !important;
+    background-color: var(--transparent-btn-color) !important;
+    min-width: 0rem !important;
+    color: var(--dark-btn-color) !important;
+}

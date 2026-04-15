@@ -1,0 +1,30 @@
+[
+    {
+        "code": "GENERAL_DENTIST",
+        "name": "General Dentist"
+    },
+    {
+        "code": "ENDODONTIST",
+        "name": "Endodontist"
+    },
+    {
+        "code": "PERIODONTIST",
+        "name": "Periodontist"
+    },
+    {
+        "code": "ORTHODONTIST",
+        "name": "Orthodontist"
+    },
+    {
+        "code": "PEDODONTIST",
+        "name": "Pedodontist"
+    },
+    {
+        "code": "HYGIENIST",
+        "name": "Hygienist"
+    },
+    {
+        "code": "SURGEON",
+        "name": "Surgeon"
+    }
+]

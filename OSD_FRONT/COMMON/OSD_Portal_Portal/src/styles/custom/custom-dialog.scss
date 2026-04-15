@@ -1,0 +1,90 @@
+.custom-dialog.p-dialog.p-component {
+    border-radius: 1rem !important;
+    background-color: var(--custom-white-color) !important;
+    width: 50vw !important;
+    overflow: hidden;
+}
+
+.custom-dialog.p-dialog:not(.p-dialog-maximized) {
+    width: 50vw !important;
+}
+
+.custom-dialog-lg-width.p-dialog:not(.p-dialog-maximized) {
+    width: 70vw !important;
+}
+
+.p-dialog-mask {
+    padding: 1rem !important;
+}
+
+.custom-dialog-width.p-dialog.p-component {
+    width: auto !important;
+    max-width: 35vw !important;
+}
+
+.custom-dialog-maximized.p-dialog-maximized {
+    transition: none !important;
+    transform: none !important;
+    margin: 0 !important;
+    width: 100% !important;
+    height: 100% !important;
+    max-height: 100% !important;
+    top: 0 !important;
+    left: 0 !important;
+}
+
+@media (max-width: 1024px) {
+    .custom-dialog-width.p-dialog.p-component {
+        max-width: 45vw !important;
+    }
+}
+
+@media (max-width: 768px) {
+    .custom-dialog.p-dialog.p-component {
+        width: 60vw !important;
+    }
+
+    .custom-dialog-width.p-dialog.p-component {
+        max-width: 55vw !important;
+    }
+}
+
+@media (max-width: 480px) {
+    .custom-dialog.p-dialog.p-component {
+        width: 75vw !important;
+    }
+
+    .custom-dialog-width.p-dialog.p-component {
+        max-width: 70vw !important;
+    }
+}
+
+@media (max-width: 376px) {
+    .custom-dialog.p-dialog.p-component {
+        width: 85vw !important;
+    }
+
+    .custom-dialog-width.p-dialog.p-component {
+        max-width: 85vw !important;
+    }
+}
+
+.custom-dialog .p-dialog-header {
+    border-top-right-radius: 0px !important;
+    border-top-left-radius: 0px !important;
+    border-bottom-left-radius: 15px !important;
+    padding: 0 !important;
+    position: absolute !important;
+    right: 0 !important;
+    z-index: 1 !important;
+}
+
+.custom-dialog .p-dialog-content {
+    border-radius: 12.5px !important;
+    border-top-right-radius: 0 !important;
+    border-top-left-radius: 0 !important;
+    padding: 0rem !important;
+    display: flex !important;
+    flex-direction: column;
+    background-color: var(--custom-transparent-color) !important;
+}

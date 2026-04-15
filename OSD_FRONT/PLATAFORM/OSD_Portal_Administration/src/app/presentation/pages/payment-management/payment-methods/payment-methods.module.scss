@@ -1,0 +1,26 @@
+.container {
+    display: flex;
+    flex-wrap: wrap;
+    padding: 10px 10px 0px 10px;
+    background-color: var(--white-btn-color);
+    height: 100%;
+    overflow: auto;
+}
+
+.card_content {
+    background-color: var(--white-btn-color);
+}
+
+.card_container {
+    padding: 10px;
+}
+
+.button_transparent {
+    background-color: var(--white-btn-color) !important;
+    color: var(--silver-btn-color) !important;
+    font-size: 40px;
+
+    span {
+        font-size: 40px !important;
+    }
+}

@@ -1,0 +1,35 @@
+{
+    "compilerOptions": {
+        "target": "ES6",
+        "outDir": "dist",
+        "lib": ["dom", "dom.iterable", "esnext"],
+        "allowJs": true,
+        "skipLibCheck": true,
+        "esModuleInterop": true,
+        "allowSyntheticDefaultImports": true,
+        "strict": false,
+        "forceConsistentCasingInFileNames": true,
+        "module": "esnext",
+        "moduleResolution": "node",
+        "isolatedModules": true,
+        "resolveJsonModule": true,
+        "noEmit": true,
+        "jsx": "react",
+        "sourceMap": true,
+        "declaration": true,
+        "noUnusedLocals": false,
+        "noUnusedParameters": false,
+        "incremental": true,
+        "noFallthroughCasesInSwitch": true,
+        "baseUrl": ".",
+        "paths": {
+            "shared-types": ["../shared-types/src"],
+            "shared-types-product": ["../shared-types-product/src"],
+            "library-generic": ["../library-generic/src"],
+            "library-generic-product": ["../library-generic-product/src"],
+            "ui-components": ["../ui-components/src"]
+        }
+    },
+    "include": ["src/**/*", "types"],
+    "exclude": ["node_modules", "build", "dist"]
+}

@@ -1,0 +1,882 @@
+:root {
+    --custom-primary-color: #f768d1;
+    --custom-primary-active-color: #d459ac;
+    --custom-primary-hover-color: #c1509c;
+    --custom-primary-outline-color: #f5a3d950;
+
+    --custom-secondary-color: #02024a;
+    --custom-secondary-active-color: #04046e;
+    --custom-secondary-hover-color: #030358;
+    --custom-secondary-outline-color: #e4e4ff50;
+    --custom-secondary-outline-color-no-opacity: #e4e4ff;
+
+    --custom-secondary90-color: #1a1b5e;
+    --custom-secondary90-active-color: #151649;
+    --custom-secondary90-hover-color: #101235;
+    --custom-secondary90-outline-color: #b0b1d850;
+
+    --custom-secondaryDark-color: #010141;
+    --custom-secondaryDark-active-color: #000033;
+    --custom-secondaryDark-hover-color: #000026;
+    --custom-secondaryDark-outline-color: #9b9bcd50;
+
+    --custom-dark-color: #202020;
+    --custom-dark-active-color: #191919;
+    --custom-dark-hover-color: #141414;
+    --custom-dark-outline-color: #a8a8a850;
+
+    --custom-nevada-color: #606970;
+    --custom-nevada-active-color: #4d555a;
+    --custom-nevada-hover-color: #3b4146;
+    --custom-nevada-outline-color: #b8bfc350;
+
+    --custom-white-color: #ffffff;
+    --custom-white-active-color: #e6e6e6;
+    --custom-white-hover-color: #cccccc;
+    --custom-white-outline-color: #f0f0f050;
+
+    --custom-disable-color: #eeeeee;
+    --custom-disable-active-color: #d6d6d6;
+    --custom-disable-hover-color: #bfbfbf;
+    --custom-disable-outline-color: #f2f2f250;
+
+    --custom-black-color: #000000;
+    --custom-black-active-color: #1a1a1a;
+    --custom-black-hover-color: #333333;
+    --custom-black-outline-color: #4d4d4d50;
+
+    --custom-blue-color: #005eff;
+    --custom-blue-active-color: #004bcc;
+    --custom-blue-hover-color: #003999;
+    --custom-blue-outline-color: #99c2ff50;
+
+    --custom-catskillWhite-color: #f1f5f8;
+    --custom-catskillWhite-active-color: #d9dee1;
+    --custom-catskillWhite-hover-color: #c2c8cb;
+    --custom-catskillWhite-outline-color: #e5e9ec50;
+
+    --custom-link-color: #0066cc;
+    --custom-link-active-color: #0052a3;
+    --custom-link-hover-color: #004080;
+    --custom-link-outline-color: #99b8e550;
+
+    --custom-botticelli-color: #c8d5e0;
+    --custom-botticelli-active-color: #aabecf;
+    --custom-botticelli-hover-color: #8da6bf;
+    --custom-botticelli-outline-color: #e0e8ef50;
+
+    --custom-text2-color: #a1a5be;
+    --custom-text2-active-color: #8387a1;
+    --custom-text2-hover-color: #676b83;
+    --custom-text2-outline-color: #c7c9d850;
+
+    --custom-grayInactive-color: #192342;
+    --custom-grayInactive-active-color: #141b35;
+    --custom-grayInactive-hover-color: #0f1428;
+    --custom-grayInactive-outline-color: #b0b3c550;
+
+    --custom-secondaryLine-color: #677191;
+    --custom-secondaryLine-active-color: #525a73;
+    --custom-secondaryLine-hover-color: #3d4355;
+    --custom-secondaryLine-outline-color: #b8bfcf50;
+
+    --custom-warning-color: #f52020;
+    --custom-warning-active-color: #d41919;
+    --custom-warning-hover-color: #c31717;
+    --custom-warning-outline-color: #f5a3a350;
+
+    --custom-light-color: #f2f2f2;
+    --custom-light-active-color: #d9d9d9;
+    --custom-light-hover-color: #c0c0c0;
+    --custom-light-outline-color: #e5e5e550;
+
+    --custom-lines-color: #dde2e5;
+    --custom-lines-active-color: #bcc2c5;
+    --custom-lines-hover-color: #9da2a5;
+    --custom-lines-outline-color: #e8ebec50;
+
+    --custom-silver-color: #c4c4c4;
+    --custom-silver-active-color: #a1a1a1;
+    --custom-silver-hover-color: #8c8c8c;
+    --custom-silver-outline-color: #e4e4e450;
+
+    --custom-whiteLight-color: #f9fbff;
+    --custom-whiteLight-active-color: #dce3f1;
+    --custom-whiteLight-hover-color: #b8c6e3;
+    --custom-whiteLight-outline-color: #c5d3ff50;
+
+    --custom-whiteBackGray-color: #f1f2f4;
+    --custom-whiteBackGray-active-color: #d6d8dc;
+    --custom-whiteBackGray-hover-color: #b6b8bd;
+    --custom-whiteBackGray-outline-color: #d9dbe050;
+
+    --custom-whiteBack-color: #f3f6ff;
+    --custom-whiteBack-active-color: #d1d8ff;
+    --custom-whiteBack-hover-color: #a9b8ff;
+    --custom-whiteBack-outline-color: #dde1ff50;
+
+    --custom-lima-color: #82c91d;
+    --custom-lima-active-color: #6e9a16;
+    --custom-lima-hover-color: #5c7f12;
+    --custom-lima-outline-color: #b1e58750;
+
+    --custom-success-color: #01bbac;
+    --custom-success-active-color: #019b94;
+    --custom-success-hover-color: #018f84;
+    --custom-success-outline-color: #7ff0d550;
+
+    --custom-alert-color: #ff9549;
+    --custom-alert-active-color: #ff7f2f;
+    --custom-alert-hover-color: #ff6826;
+    --custom-alert-outline-color: #ffb98c50;
+
+    --custom-transparent-color: transparent;
+    --custom-transparent-active-color: rgba(0, 0, 0, 0.1);
+    --custom-transparent-hover-color: rgba(0, 0, 0, 0.2);
+    --custom-transparent-outline-color: rgba(0, 0, 0, 0.3) 50;
+
+    --custom-aliceblue-color: #f0f8ff;
+    --custom-aliceblue-active-color: #d1e5f3;
+    --custom-aliceblue-hover-color: #a9d4e9;
+    --custom-aliceblue-outline-color: #b8d4f750;
+
+    --custom-antiquewhite-color: #faebd7;
+    --custom-antiquewhite-active-color: #f4d6b0;
+    --custom-antiquewhite-hover-color: #f1c39a;
+    --custom-antiquewhite-outline-color: #f9d9b650;
+
+    --custom-aqua-color: #00ffff;
+    --custom-aqua-active-color: #00e5e5;
+    --custom-aqua-hover-color: #00cccc;
+    --custom-aqua-outline-color: #80ffff50;
+
+    --custom-aquamarine-color: #7fffd4;
+    --custom-aquamarine-active-color: #6cdbb9;
+    --custom-aquamarine-hover-color: #5ac59e;
+    --custom-aquamarine-outline-color: #a4ffdd50;
+
+    --custom-azure-color: #f0ffff;
+    --custom-azure-active-color: #e0f8f8;
+    --custom-azure-hover-color: #c0f0f0;
+    --custom-azure-outline-color: #d1f8f850;
+
+    --custom-beige-color: #f5f5dc;
+    --custom-beige-active-color: #e0e0b8;
+    --custom-beige-hover-color: #c0c0a0;
+    --custom-beige-outline-color: #e4e4b850;
+
+    --custom-bisque-color: #ffe4c4;
+    --custom-bisque-active-color: #ffcc99;
+    --custom-bisque-hover-color: #ffbb80;
+    --custom-bisque-outline-color: #ffd69950;
+
+    --custom-blanchedalmond-color: #ffebcd;
+    --custom-blanchedalmond-active-color: #ffd9b3;
+    --custom-blanchedalmond-hover-color: #ffcc99;
+    --custom-blanchedalmond-outline-color: #ffddbb50;
+
+    --custom-blueviolet-color: #8a2be2;
+    --custom-blueviolet-active-color: #7a1fd1;
+    --custom-blueviolet-hover-color: #6818b8;
+    --custom-blueviolet-outline-color: #9b3bff50;
+
+    --custom-brown-color: #a52a2a;
+    --custom-brown-active-color: #8c2525;
+    --custom-brown-hover-color: #752020;
+    --custom-brown-outline-color: #d38b8b50;
+
+    --custom-burlywood-color: #deb887;
+    --custom-burlywood-active-color: #d1a56d;
+    --custom-burlywood-hover-color: #c18a5d;
+    --custom-burlywood-outline-color: #f3cfa750;
+
+    --custom-cadetblue-color: #5f9ea0;
+    --custom-cadetblue-active-color: #4c7f80;
+    --custom-cadetblue-hover-color: #3b6a6a;
+    --custom-cadetblue-outline-color: #7fb9b150;
+
+    --custom-chartreuse-color: #7fff00;
+    --custom-chartreuse-active-color: #6fd600;
+    --custom-chartreuse-hover-color: #5fcd00;
+    --custom-chartreuse-outline-color: #aaff6650;
+
+    --custom-chocolate-color: #d2691e;
+    --custom-chocolate-active-color: #b25a1a;
+    --custom-chocolate-hover-color: #9e4e17;
+    --custom-chocolate-outline-color: #e4a66e50;
+
+    --custom-coral-color: #ff7f50;
+    --custom-coral-active-color: #ff6b3e;
+    --custom-coral-hover-color: #ff5b33;
+    --custom-coral-outline-color: #ffb0a350;
+
+    --custom-cornflowerblue-color: #6495ed;
+    --custom-cornflowerblue-active-color: #4f80c2;
+    --custom-cornflowerblue-hover-color: #3f6ab8;
+    --custom-cornflowerblue-outline-color: #7aa8f450;
+
+    --custom-cornsilk-color: #fff8dc;
+    --custom-cornsilk-active-color: #fff0c2;
+    --custom-cornsilk-hover-color: #ffe89e;
+    --custom-cornsilk-outline-color: #fff2b850;
+
+    --custom-crimson-color: #dc143c;
+    --custom-crimson-active-color: #c11235;
+    --custom-crimson-hover-color: #a0102a;
+    --custom-crimson-outline-color: #e77b8550;
+
+    --custom-cyan-color: #00ffff;
+    --custom-cyan-active-color: #00e5e5;
+    --custom-cyan-hover-color: #00cccc;
+    --custom-cyan-outline-color: #80ffff50;
+
+    --custom-darkblue-color: #00008b;
+    --custom-darkblue-active-color: #00007a;
+    --custom-darkblue-hover-color: #000069;
+    --custom-darkblue-outline-color: #4c4cbf50;
+
+    --custom-darkcyan-color: #008b8b;
+    --custom-darkcyan-active-color: #007a7a;
+    --custom-darkcyan-hover-color: #006666;
+    --custom-darkcyan-outline-color: #4dbdbd50;
+
+    --custom-darkgoldenrod-color: #b8860b;
+    --custom-darkgoldenrod-active-color: #9e7809;
+    --custom-darkgoldenrod-hover-color: #8c6708;
+    --custom-darkgoldenrod-outline-color: #d7a52d50;
+
+    --custom-darkgray-color: #a9a9a9;
+    --custom-darkgray-active-color: #8c8c8c;
+    --custom-darkgray-hover-color: #747474;
+    --custom-darkgray-outline-color: #bfbfbf50;
+
+    --custom-darkgreen-color: #006400;
+    --custom-darkgreen-active-color: #004c00;
+    --custom-darkgreen-hover-color: #003b00;
+    --custom-darkgreen-outline-color: #4d9f4d50;
+
+    --custom-darkkhaki-color: #bdb76b;
+    --custom-darkkhaki-active-color: #a8975f;
+    --custom-darkkhaki-hover-color: #968a53;
+    --custom-darkkhaki-outline-color: #d0c88f50;
+
+    --custom-darkmagenta-color: #8b008b;
+    --custom-darkmagenta-active-color: #760075;
+    --custom-darkmagenta-hover-color: #650065;
+    --custom-darkmagenta-outline-color: #a84ca850;
+
+    --custom-darkolivegreen-color: #556b2f;
+    --custom-darkolivegreen-active-color: #4a5c29;
+    --custom-darkolivegreen-hover-color: #3e4d22;
+    --custom-darkolivegreen-outline-color: #6f7f5350;
+
+    --custom-darkorange-color: #ff8c00;
+    --custom-darkorange-active-color: #e87c00;
+    --custom-darkorange-hover-color: #cc6b00;
+    --custom-darkorange-outline-color: #ffb84d50;
+
+    --custom-darkorchid-color: #9932cc;
+    --custom-darkorchid-active-color: #8a29b3;
+    --custom-darkorchid-hover-color: #7a2499;
+    --custom-darkorchid-outline-color: #b54dff50;
+
+    --custom-darkred-color: #8b0000;
+    --custom-darkred-active-color: #7a0000;
+    --custom-darkred-hover-color: #690000;
+    --custom-darkred-outline-color: #b24f4f50;
+
+    --custom-darksalmon-color: #e9967a;
+    --custom-darksalmon-active-color: #d07f64;
+    --custom-darksalmon-hover-color: #c07a5a;
+    --custom-darksalmon-outline-color: #f1b18b50;
+
+    --custom-darkseagreen-color: #8fbc8f;
+    --custom-darkseagreen-active-color: #7a9e7a;
+    --custom-darkseagreen-hover-color: #698f69;
+    --custom-darkseagreen-outline-color: #a1d1a150;
+
+    --custom-darkslateblue-color: #483d8b;
+    --custom-darkslateblue-active-color: #3e3577;
+    --custom-darkslateblue-hover-color: #332e66;
+    --custom-darkslateblue-outline-color: #7070d150;
+
+    --custom-darkslategray-color: #2f4f4f;
+    --custom-darkslategray-active-color: #2a4444;
+    --custom-darkslategray-hover-color: #243838;
+    --custom-darkslategray-outline-color: #5f7f7f50;
+
+    --custom-darkturquoise-color: #00ced1;
+    --custom-darkturquoise-active-color: #00b8b3;
+    --custom-darkturquoise-hover-color: #00a0a0;
+    --custom-darkturquoise-outline-color: #66e6e650;
+
+    --custom-darkviolet-color: #9400d3;
+    --custom-darkviolet-active-color: #7f00b3;
+    --custom-darkviolet-hover-color: #6a00a3;
+    --custom-darkviolet-outline-color: #b733e650;
+
+    --custom-deeppink-color: #ff1493;
+    --custom-deeppink-active-color: #e50084;
+    --custom-deeppink-hover-color: #d10075;
+    --custom-deeppink-outline-color: #ff66b350;
+
+    --custom-deepskyblue-color: #00bfff;
+    --custom-deepskyblue-active-color: #00a2d1;
+    --custom-deepskyblue-hover-color: #0090b3;
+    --custom-deepskyblue-outline-color: #66ccff50;
+
+    --custom-dimgray-color: #696969;
+    --custom-dimgray-active-color: #595959;
+    --custom-dimgray-hover-color: #484848;
+    --custom-dimgray-outline-color: #b3b3b350;
+
+    --custom-dodgerblue-color: #1e90ff;
+    --custom-dodgerblue-active-color: #1a7bcc;
+    --custom-dodgerblue-hover-color: #156ab3;
+    --custom-dodgerblue-outline-color: #66aaff50;
+
+    --custom-firebrick-color: #b22222;
+    --custom-firebrick-active-color: #9a1d1d;
+    --custom-firebrick-hover-color: #8a1919;
+    --custom-firebrick-outline-color: #d18f8f50;
+
+    --custom-floralwhite-color: #fffaf0;
+    --custom-floralwhite-active-color: #fef3e6;
+    --custom-floralwhite-hover-color: #fce8d7;
+    --custom-floralwhite-outline-color: #fff1d750;
+
+    --custom-forestgreen-color: #228b22;
+    --custom-forestgreen-active-color: #1e7a1e;
+    --custom-forestgreen-hover-color: #1a681a;
+    --custom-forestgreen-outline-color: #62bb6250;
+
+    --custom-fuchsia-color: #ff00ff;
+    --custom-fuchsia-active-color: #e500e5;
+    --custom-fuchsia-hover-color: #d100d1;
+    --custom-fuchsia-outline-color: #ff66ff50;
+
+    --custom-gainsboro-color: #dcdcdc;
+    --custom-gainsboro-active-color: #c0c0c0;
+    --custom-gainsboro-hover-color: #a8a8a8;
+    --custom-gainsboro-outline-color: #e6e6e650;
+
+    --custom-ghostwhite-color: #f8f8ff;
+    --custom-ghostwhite-active-color: #e0e0ff;
+    --custom-ghostwhite-hover-color: #c8c8ff;
+    --custom-ghostwhite-outline-color: #f1f1ff50;
+
+    --custom-gold-color: #ffd700;
+    --custom-gold-active-color: #e6c100;
+    --custom-gold-hover-color: #ccaa00;
+    --custom-gold-outline-color: #ffea6650;
+
+    --custom-goldenrod-color: #daa520;
+    --custom-goldenrod-active-color: #c9911c;
+    --custom-goldenrod-hover-color: #b78c19;
+    --custom-goldenrod-outline-color: #e6bf7350;
+
+    --custom-gray-color: #808080;
+    --custom-gray-active-color: #707070;
+    --custom-gray-hover-color: #595959;
+    --custom-gray-outline-color: #b3b3b350;
+
+    --custom-green-color: #008000;
+    --custom-green-active-color: #006600;
+    --custom-green-hover-color: #004d00;
+    --custom-green-outline-color: #4d9d4d50;
+
+    --custom-greenyellow-color: #adff2f;
+    --custom-greenyellow-active-color: #9eff28;
+    --custom-greenyellow-hover-color: #8ae222;
+    --custom-greenyellow-outline-color: #c7ff7a50;
+
+    --custom-honeydew-color: #f0fff0;
+    --custom-honeydew-active-color: #e6f8e6;
+    --custom-honeydew-hover-color: #d9f2d9;
+    --custom-honeydew-outline-color: #d9ffd950;
+
+    --custom-hotpink-color: #ff69b4;
+    --custom-hotpink-active-color: #e55b9e;
+    --custom-hotpink-hover-color: #d44e8b;
+    --custom-hotpink-outline-color: #ff99cc50;
+
+    --custom-indianred-color: #cd5c5c;
+    --custom-indianred-active-color: #b04f4f;
+    --custom-indianred-hover-color: #9a4343;
+    --custom-indianred-outline-color: #e2b2b250;
+
+    --custom-indigo-color: #4b0082;
+    --custom-indigo-active-color: #430070;
+    --custom-indigo-hover-color: #3a0062;
+    --custom-indigo-outline-color: #6a47b350;
+
+    --custom-ivory-color: #fffff0;
+    --custom-ivory-active-color: #fdfdf0;
+    --custom-ivory-hover-color: #f4f4e6;
+    --custom-ivory-outline-color: #f8f8cc50;
+
+    --custom-khaki-color: #f0e68c;
+    --custom-khaki-active-color: #e6d15a;
+    --custom-khaki-hover-color: #d6c14d;
+    --custom-khaki-outline-color: #f2e27d50;
+
+    --custom-lavender-color: #e6e6fa;
+    --custom-lavender-active-color: #d6d6f0;
+    --custom-lavender-hover-color: #c6c6e6;
+    --custom-lavender-outline-color: #e1d9f250;
+
+    --custom-lavenderblush-color: #fff0f5;
+    --custom-lavenderblush-active-color: #fef0f0;
+    --custom-lavenderblush-hover-color: #fcedf4;
+    --custom-lavenderblush-outline-color: #ffe6f250;
+
+    --custom-lawngreen-color: #7cfc00;
+    --custom-lawngreen-active-color: #6ce100;
+    --custom-lawngreen-hover-color: #5ada00;
+    --custom-lawngreen-outline-color: #9cff6650;
+
+    --custom-lemonchiffon-color: #fffacd;
+    --custom-lemonchiffon-active-color: #fef6b3;
+    --custom-lemonchiffon-hover-color: #fced9f;
+    --custom-lemonchiffon-outline-color: #fffdb350;
+
+    --custom-lightblue-color: #add8e6;
+    --custom-lightblue-active-color: #9ecce0;
+    --custom-lightblue-hover-color: #8fb9d9;
+    --custom-lightblue-outline-color: #c2e2f050;
+
+    --custom-lightcoral-color: #f08080;
+    --custom-lightcoral-active-color: #e06b6b;
+    --custom-lightcoral-hover-color: #d45f5f;
+    --custom-lightcoral-outline-color: #f2a3a350;
+
+    --custom-lightcyan-color: #e0ffff;
+    --custom-lightcyan-active-color: #c8f7f7;
+    --custom-lightcyan-hover-color: #b2f0f0;
+    --custom-lightcyan-outline-color: #e6ffff50;
+
+    --custom-lightgoldenrodyellow-color: #fafad2;
+    --custom-lightgoldenrodyellow-active-color: #f1e3b8;
+    --custom-lightgoldenrodyellow-hover-color: #e5d59e;
+    --custom-lightgoldenrodyellow-outline-color: #f6f1d250;
+
+    --custom-lightgrey-color: #d3d3d3;
+    --custom-lightgrey-active-color: #b8b8b8;
+    --custom-lightgrey-hover-color: #a0a0a0;
+    --custom-lightgrey-outline-color: #e0e0e050;
+
+    --custom-lightgreen-color: #90ee90;
+    --custom-lightgreen-active-color: #80e680;
+    --custom-lightgreen-hover-color: #6fd56f;
+    --custom-lightgreen-outline-color: #a7f1a750;
+
+    --custom-lightpink-color: #ffb6c1;
+    --custom-lightpink-active-color: #e6a2b0;
+    --custom-lightpink-hover-color: #d48e9f;
+    --custom-lightpink-outline-color: #f4c2d450;
+
+    --custom-lightsalmon-color: #ffa07a;
+    --custom-lightsalmon-active-color: #e68a6a;
+    --custom-lightsalmon-hover-color: #d6785e;
+    --custom-lightsalmon-outline-color: #ffbfae50;
+
+    --custom-lightseagreen-color: #20b2aa;
+    --custom-lightseagreen-active-color: #1c9b96;
+    --custom-lightseagreen-hover-color: #179688;
+    --custom-lightseagreen-outline-color: #66c0b350;
+
+    --custom-lightskyblue-color: #87cefa;
+    --custom-lightskyblue-active-color: #7cb8e6;
+    --custom-lightskyblue-hover-color: #6da7d3;
+    --custom-lightskyblue-outline-color: #aad9f550;
+
+    --custom-lightslategray-color: #778899;
+    --custom-lightslategray-active-color: #6c7f88;
+    --custom-lightslategray-hover-color: #5a6f77;
+    --custom-lightslategray-outline-color: #a8b4b850;
+
+    --custom-lightsteelblue-color: #b0c4de;
+    --custom-lightsteelblue-active-color: #9baecd;
+    --custom-lightsteelblue-hover-color: #8a98bc;
+    --custom-lightsteelblue-outline-color: #c6d3e550;
+
+    --custom-lightyellow-color: #ffffe0;
+    --custom-lightyellow-active-color: #fef8c8;
+    --custom-lightyellow-hover-color: #fdf2a9;
+    --custom-lightyellow-outline-color: #fefad150;
+
+    --custom-lime-color: #00ff00;
+    --custom-lime-active-color: #00e600;
+    --custom-lime-hover-color: #00cc00;
+    --custom-lime-outline-color: #66ff6650;
+
+    --custom-limegreen-color: #32cd32;
+    --custom-limegreen-active-color: #2eb82e;
+    --custom-limegreen-hover-color: #27a827;
+    --custom-limegreen-outline-color: #66d96650;
+
+    --custom-linen-color: #faf0e6;
+    --custom-linen-active-color: #f8e1d5;
+    --custom-linen-hover-color: #f6d6c2;
+    --custom-linen-outline-color: #fbedcc50;
+
+    --custom-magenta-color: #ff00ff;
+    --custom-magenta-active-color: #e600e6;
+    --custom-magenta-hover-color: #d100d1;
+    --custom-magenta-outline-color: #ff66ff50;
+
+    --custom-maroon-color: #800000;
+    --custom-maroon-active-color: #6e0000;
+    --custom-maroon-hover-color: #5c0000;
+    --custom-maroon-outline-color: #b34d4d50;
+
+    --custom-mediumaquamarine-color: #66cdaa;
+    --custom-mediumaquamarine-active-color: #5abf99;
+    --custom-mediumaquamarine-hover-color: #4ea88a;
+    --custom-mediumaquamarine-outline-color: #99e0c650;
+
+    --custom-mediumblue-color: #0000cd;
+    --custom-mediumblue-active-color: #0000b3;
+    --custom-mediumblue-hover-color: #00009c;
+    --custom-mediumblue-outline-color: #6666ff50;
+
+    --custom-mediumorchid-color: #ba55d3;
+    --custom-mediumorchid-active-color: #a14db3;
+    --custom-mediumorchid-hover-color: #8f47a1;
+    --custom-mediumorchid-outline-color: #d78ce750;
+
+    --custom-mediumpurple-color: #9370d8;
+    --custom-mediumpurple-active-color: #7f62b8;
+    --custom-mediumpurple-hover-color: #6a57a2;
+    --custom-mediumpurple-outline-color: #a07fdf50;
+
+    --custom-mediumseagreen-color: #3cb371;
+    --custom-mediumseagreen-active-color: #359c64;
+    --custom-mediumseagreen-hover-color: #2d8a59;
+    --custom-mediumseagreen-outline-color: #66c88f50;
+
+    --custom-mediumslateblue-color: #7b68ee;
+    --custom-mediumslateblue-active-color: #6a5be6;
+    --custom-mediumslateblue-hover-color: #5b4cdb;
+    --custom-mediumslateblue-outline-color: #9a8ef050;
+
+    --custom-mediumspringgreen-color: #00fa9a;
+    --custom-mediumspringgreen-active-color: #00e78f;
+    --custom-mediumspringgreen-hover-color: #00cf7f;
+    --custom-mediumspringgreen-outline-color: #66ffb350;
+
+    --custom-mediumturquoise-color: #48d1cc;
+    --custom-mediumturquoise-active-color: #43b8b3;
+    --custom-mediumturquoise-hover-color: #3a9c9d;
+    --custom-mediumturquoise-outline-color: #76d7d450;
+
+    --custom-mediumvioletred-color: #c71585;
+    --custom-mediumvioletred-active-color: #b31477;
+    --custom-mediumvioletred-hover-color: #9e126b;
+    --custom-mediumvioletred-outline-color: #e673a850;
+
+    --custom-midnightblue-color: #191970;
+    --custom-midnightblue-active-color: #17165f;
+    --custom-midnightblue-hover-color: #14134e;
+    --custom-midnightblue-outline-color: #4d4c7c50;
+
+    --custom-mintcream-color: #f5fffa;
+    --custom-mintcream-active-color: #e6f9f1;
+    --custom-mintcream-hover-color: #d4f4e7;
+    --custom-mintcream-outline-color: #b7f0e050;
+
+    --custom-mistyrose-color: #ffe4e1;
+    --custom-mistyrose-active-color: #ffdad7;
+    --custom-mistyrose-hover-color: #ffcdc2;
+    --custom-mistyrose-outline-color: #ffefeb50;
+
+    --custom-moccasin-color: #ffe4b5;
+    --custom-moccasin-active-color: #ffdda3;
+    --custom-moccasin-hover-color: #ffcb92;
+    --custom-moccasin-outline-color: #ffeebf50;
+
+    --custom-navajowhite-color: #ffdead;
+    --custom-navajowhite-active-color: #ffd4a8;
+    --custom-navajowhite-hover-color: #ffbf97;
+    --custom-navajowhite-outline-color: #ffedc450;
+
+    --custom-navy-color: #000080;
+    --custom-navy-active-color: #00006b;
+    --custom-navy-hover-color: #00005d;
+    --custom-navy-outline-color: #3333b350;
+
+    --custom-oldlace-color: #fdf5e6;
+    --custom-oldlace-active-color: #f9ebd8;
+    --custom-oldlace-hover-color: #f6e0c3;
+    --custom-oldlace-outline-color: #fef0d150;
+
+    --custom-olive-color: #808000;
+    --custom-olive-active-color: #6e7300;
+    --custom-olive-hover-color: #5e6200;
+    --custom-olive-outline-color: #b3b30050;
+
+    --custom-olivedrab-color: #6b8e23;
+    --custom-olivedrab-active-color: #5f7a21;
+    --custom-olivedrab-hover-color: #4f6a1a;
+    --custom-olivedrab-outline-color: #9b9e5650;
+
+    --custom-orange-color: #ffa500;
+    --custom-orange-active-color: #e69400;
+    --custom-orange-hover-color: #d57f00;
+    --custom-orange-outline-color: #ffb84d50;
+
+    --custom-orangered-color: #ff4500;
+    --custom-orangered-active-color: #e63e00;
+    --custom-orangered-hover-color: #d33a00;
+    --custom-orangered-outline-color: #ff734d50;
+
+    --custom-orchid-color: #da70d6;
+    --custom-orchid-active-color: #c361c1;
+    --custom-orchid-hover-color: #b054b0;
+    --custom-orchid-outline-color: #e095e150;
+
+    --custom-palegoldenrod-color: #eee8aa;
+    --custom-palegoldenrod-active-color: #e0d78f;
+    --custom-palegoldenrod-hover-color: #d2c67d;
+    --custom-palegoldenrod-outline-color: #f3f0b750;
+
+    --custom-palegreen-color: #98fb98;
+    --custom-palegreen-active-color: #8ff588;
+    --custom-palegreen-hover-color: #80e57b;
+    --custom-palegreen-outline-color: #b5fbb650;
+
+    --custom-paleturquoise-color: #afeeee;
+    --custom-paleturquoise-active-color: #9fe1e1;
+    --custom-paleturquoise-hover-color: #8fd6d6;
+    --custom-paleturquoise-outline-color: #c1f5f550;
+
+    --custom-palevioletred-color: #d87093;
+    --custom-palevioletred-active-color: #c16482;
+    --custom-palevioletred-hover-color: #b35b74;
+    --custom-palevioletred-outline-color: #e195ab50;
+
+    --custom-papayawhip-color: #ffefd5;
+    --custom-papayawhip-active-color: #ffe1b7;
+    --custom-papayawhip-hover-color: #ffd1a0;
+    --custom-papayawhip-outline-color: #ffe8c250;
+
+    --custom-peachpuff-color: #ffdab9;
+    --custom-peachpuff-active-color: #ffcd9e;
+    --custom-peachpuff-hover-color: #ffbf8a;
+    --custom-peachpuff-outline-color: #ffedc150;
+
+    --custom-peru-color: #cd853f;
+    --custom-peru-active-color: #b77a36;
+    --custom-peru-hover-color: #9f6c2e;
+    --custom-peru-outline-color: #e59b6450;
+
+    --custom-pink-color: #ffc0cb;
+    --custom-pink-active-color: #fbb1c6;
+    --custom-pink-hover-color: #f69db6;
+    --custom-pink-outline-color: #ffcad750;
+
+    --custom-plum-color: #dda0dd;
+    --custom-plum-active-color: #c27dd2;
+    --custom-plum-hover-color: #b06bbf;
+    --custom-plum-outline-color: #e2a5e950;
+
+    --custom-powderblue-color: #b0e0e6;
+    --custom-powderblue-active-color: #a0c8d4;
+    --custom-powderblue-hover-color: #90aabf;
+    --custom-powderblue-outline-color: #c7d7db50;
+
+    --custom-purple-color: #800080;
+    --custom-purple-active-color: #6f006f;
+    --custom-purple-hover-color: #5e005e;
+    --custom-purple-outline-color: #9b3b9b50;
+
+    --custom-rebeccapurple-color: #663399;
+    --custom-rebeccapurple-active-color: #5a2e8e;
+    --custom-rebeccapurple-hover-color: #4c2582;
+    --custom-rebeccapurple-outline-color: #7f4f7f50;
+
+    --custom-red2-color: #ff0000;
+    --custom-red2-active-color: #e60000;
+    --custom-red2-hover-color: #cc0000;
+    --custom-red2-outline-color: #ff4d4d50;
+
+    --custom-rosybrown-color: #bc8f8f;
+    --custom-rosybrown-active-color: #a67a7a;
+    --custom-rosybrown-hover-color: #9a6c6c;
+    --custom-rosybrown-outline-color: #d0a3a350;
+
+    --custom-royalblue-color: #4169e1;
+    --custom-royalblue-active-color: #3a5db7;
+    --custom-royalblue-hover-color: #345ca6;
+    --custom-royalblue-outline-color: #5e82d750;
+
+    --custom-saddlebrown-color: #8b4513;
+    --custom-saddlebrown-active-color: #7a3c11;
+    --custom-saddlebrown-hover-color: #69330f;
+    --custom-saddlebrown-outline-color: #9b664750;
+
+    --custom-salmon-color: #fa8072;
+    --custom-salmon-active-color: #f17f69;
+    --custom-salmon-hover-color: #e87060;
+    --custom-salmon-outline-color: #f5a8a050;
+
+    --custom-sandybrown-color: #f4a460;
+    --custom-sandybrown-active-color: #e68c4f;
+    --custom-sandybrown-hover-color: #d77d47;
+    --custom-sandybrown-outline-color: #f7cba150;
+
+    --custom-seagreen-color: #2e8b57;
+    --custom-seagreen-active-color: #26774b;
+    --custom-seagreen-hover-color: #1f6a42;
+    --custom-seagreen-outline-color: #439d6d50;
+
+    --custom-seashell-color: #fff5ee;
+    --custom-seashell-active-color: #ffe3d8;
+    --custom-seashell-hover-color: #ffd0c3;
+    --custom-seashell-outline-color: #fff9f250;
+
+    --custom-sienna-color: #a0522d;
+    --custom-sienna-active-color: #8e4626;
+    --custom-sienna-hover-color: #7d3d22;
+    --custom-sienna-outline-color: #b4786150;
+
+    --custom-silver2-color: #c0c0c0;
+    --custom-silver2-active-color: #b3b3b3;
+    --custom-silver2-hover-color: #a6a6a6;
+    --custom-silver2-outline-color: #d1d1d150;
+
+    --custom-skyblue-color: #87ceeb;
+    --custom-skyblue-active-color: #7ac3d7;
+    --custom-skyblue-hover-color: #69b3c8;
+    --custom-skyblue-outline-color: #a1d3e150;
+
+    --custom-slateblue-color: #6a5acd;
+    --custom-slateblue-active-color: #5c4ca3;
+    --custom-slateblue-hover-color: #4e4093;
+    --custom-slateblue-outline-color: #7e6fb750;
+
+    --custom-slategray-color: #708090;
+    --custom-slategray-active-color: #62787a;
+    --custom-slategray-hover-color: #566a69;
+    --custom-slategray-outline-color: #8d9d9d50;
+
+    --custom-snow-color: #fffafa;
+    --custom-snow-active-color: #fefafa;
+    --custom-snow-hover-color: #fdfdfd;
+    --custom-snow-outline-color: #ffffff50;
+
+    --custom-springgreen-color: #00ff7f;
+    --custom-springgreen-active-color: #00e870;
+    --custom-springgreen-hover-color: #00d763;
+    --custom-springgreen-outline-color: #33ff9950;
+
+    --custom-steelblue-color: #4682b4;
+    --custom-steelblue-active-color: #3f749e;
+    --custom-steelblue-hover-color: #35658a;
+    --custom-steelblue-outline-color: #6d98c950;
+
+    --custom-tan-color: #d2b48c;
+    --custom-tan-active-color: #c29f79;
+    --custom-tan-hover-color: #b48f6e;
+    --custom-tan-outline-color: #e6c7a750;
+
+    --custom-teal-color: #008080;
+    --custom-teal-active-color: #006666;
+    --custom-teal-hover-color: #005555;
+    --custom-teal-outline-color: #66cccc50;
+
+    --custom-thistle-color: #d8bfd8;
+    --custom-thistle-active-color: #c8a8c8;
+    --custom-thistle-hover-color: #b88bb8;
+    --custom-thistle-outline-color: #e3c8e350;
+
+    --custom-tomato-color: #ff6347;
+    --custom-tomato-active-color: #e55a42;
+    --custom-tomato-hover-color: #cc4f39;
+    --custom-tomato-outline-color: #ff7d6b50;
+
+    --custom-turquoise-color: #40e0d0;
+    --custom-turquoise-active-color: #3ac8b8;
+    --custom-turquoise-hover-color: #33b8a2;
+    --custom-turquoise-outline-color: #66e0d650;
+
+    --custom-violet-color: #ee82ee;
+    --custom-violet-active-color: #d977d7;
+    --custom-violet-hover-color: #c56fc5;
+    --custom-violet-outline-color: #f0aef050;
+
+    --custom-wheat-color: #f5deb3;
+    --custom-wheat-active-color: #e4d097;
+    --custom-wheat-hover-color: #d3c57f;
+    --custom-wheat-outline-color: #f9e2b350;
+
+    --custom-whitesmoke-color: #f5f5f5;
+    --custom-whitesmoke-active-color: #e5e5e5;
+    --custom-whitesmoke-hover-color: #d9d9d9;
+    --custom-whitesmoke-outline-color: #ffffff50;
+
+    --custom-yellow-color: #ffff00;
+    --custom-yellow-active-color: #e5e500;
+    --custom-yellow-hover-color: #cccc00;
+    --custom-yellow-outline-color: #ffff6650;
+
+    --custom-yellowgreen-color: #9acd32;
+    --custom-yellowgreen-active-color: #8aad2e;
+    --custom-yellowgreen-hover-color: #7a9c29;
+    --custom-yellowgreen-outline-color: #b1e44d50;
+
+    --custom-alert2-color: #f2ce12;
+    --custom-alert2-active-color: #d6b10f;
+    --custom-alert2-hover-color: #c0970c;
+    --custom-alert2-outline-color: #f8e15c50;
+
+    --custom-seaBlue-color: #005f97;
+    --custom-seaBlue-active-color: #004d7f;
+    --custom-seaBlue-hover-color: #003c69;
+    --custom-seaBlue-outline-color: #4d8ec650;
+
+    --custom-mediumElectricBlue-color: #005890;
+    --custom-mediumElectricBlue-active-color: #004c7a;
+    --custom-mediumElectricBlue-hover-color: #003d6d;
+    --custom-mediumElectricBlue-outline-color: #4f8fb850;
+
+    --custom-darkCelurean-color: #0257a1;
+    --custom-darkCelurean-active-color: #024c8c;
+    --custom-darkCelurean-hover-color: #023f79;
+    --custom-darkCelurean-outline-color: #3c80bf50;
+
+    --custom-information-color: #0078e8;
+    --custom-information-active-color: #0068d4;
+    --custom-information-hover-color: #0059c1;
+    --custom-information-outline-color: #66a6e050;
+
+    --custom-complementary-color: #f5dbf8;
+    --custom-complementary-active-color: #e4b8e2;
+    --custom-complementary-hover-color: #d39cd3;
+    --custom-complementary-outline-color: #f8bdf450;
+
+    --custom-zambezi-color: #5c5656;
+    --custom-zambezi-active-color: #504b4b;
+    --custom-zambezi-hover-color: #453f3f;
+    --custom-zambezi-outline-color: #7c777750;
+
+    --custom-alabaster-color: #f9f9f9;
+    --custom-alabaster-active-color: #e6e6e6;
+    --custom-alabaster-hover-color: #dcdcdc;
+    --custom-alabaster-outline-color: #ffffff50;
+
+    --custom-deepAquaBlue-color: #1896d6;
+    --custom-deepAquaBlue-active-color: #147fb5;
+    --custom-deepAquaBlue-hover-color: #126fa0;
+    --custom-deepAquaBlue-outline-color: #1896d650;
+
+    --custom-strongAmber-color: #f09c0a;
+    --custom-strongAmber-active-color: #cc8509;
+    --custom-strongAmber-hover-color: #b57508;
+    --custom-strongAmber-outline-color: #f09c0a50;
+
+    --custom-darkGreenTurquoise-color: #11c087;
+    --custom-darkGreenTurquoise-active-color: #0ea372;
+    --custom-darkGreenTurquoise-hover-color: #0c8f64;
+    --custom-darkGreenTurquoise-outline-color: #11c08750;
+}

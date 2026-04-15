@@ -1,0 +1,51 @@
+.container {
+    padding: 15px 25px;
+    display: flex;
+    flex-direction: row;
+}
+
+.content {
+    flex: 1;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    flex-wrap: wrap;
+    height: 2.5rem;
+}
+
+.iconContainer {
+    height: 2.5rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.txtContainer {
+    margin: 0 15px;
+    display: grid;
+    flex: 1;
+    flex-direction: column;
+    min-width: 0;
+    max-height: 2.5rem;
+}
+.titleContainer {
+
+}
+.title {
+    color: var(--white-btn-color);
+    font-size: 18px !important;
+    font-weight: 600;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+.descriptionContainer {
+
+}
+.description {
+    color: var(--white-btn-color);
+    font-size: 8px !important;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}

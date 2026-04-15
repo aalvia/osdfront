@@ -1,0 +1,10 @@
+.messageContainer {
+    display: flex;
+    flex-direction: row;
+    font-size: 0.7rem ;
+}
+
+.messageContent {
+    flex: 1;
+    padding: 5px;
+}
